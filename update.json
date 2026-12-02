@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.1.27",
+  "latest": "1.1.28",
   "channel": "stable",
-  "publishedAt": "2026-12-02T08:35:29.000Z",
-  "notes": "AI 换衣新增 FASHN 高质量可选档；详情抽屉右滑、自动底色与速览底色同步；印花卡片库存角标；单据卡片式展开；选款新增最近变动排序；成衣预览大图选印花；图库体检改名资产工作台并扩为六页签；套图角度中文化+自动英译+每角度表情；模特与场景选项扩到 20+。",
+  "publishedAt": "2026-12-02T10:06:48.000Z",
+  "notes": "印花卡片库存角标可见；大图选印花与窄栏按钮全面适配；顶部分类下拉可直接新建；筛选拆成印花库浮层(用)+资产工作台页签(管)；侧栏只留导航与底部设置；设置说明改小问号。",
   "packages": [
     {
-      "version": "1.1.27",
-      "file": "patch-1.1.27.zip",
-      "sha256": "7d309971e37b5df3b37a39406db3f5dba952d3f83342a5ba2585b8a88635f3dd",
-      "bytes": 5850163,
+      "version": "1.1.28",
+      "file": "patch-1.1.28.zip",
+      "sha256": "94e1fa59aad18b59690fd0fdd1eaf2c6ed9f261036266414aad3754583ba0a79",
+      "bytes": 5853798,
       "kind": "asar-zip",
-      "zipSha256": "ecd84ae748d0c308c1883099b3ec25b1e38851c2da9528ff0e589461599a5ea5"
+      "zipSha256": "9e40fecef29b309ffdba4e33048d055eff51ccca1e7003ed8f3152d0819297b0"
     }
   ]
 }
