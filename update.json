@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "product": "print-workbench",
+  "latest": "1.1.25",
+  "channel": "stable",
+  "publishedAt": "2026-12-02T03:34:36.537Z",
+  "notes": "修复套图沿用参考人像表情（母版方括号段没被剥离，新增末尾覆盖式约束）；单据入库可选库存账里数量为0的印花；套图新增六组提示词约束开关与可编辑文本。数据库升到v16。",
+  "packages": [
+    {
+      "version": "1.1.25",
+      "file": "patch-1.1.25.zip",
+      "sha256": "1318aa8d36db7e3ff2ba7d5cd2b2a36f123f1a8cac56fd65d5e36045bdc7ed90",
+      "bytes": 22481444,
+      "kind": "asar"
+    }
+  ]
+}

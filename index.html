@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>印花工作台 · 在线更新</title>
+<style>
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif; background:#f5f6f8; color:#1f2329; }
+  .card { background:#fff; border:1px solid #e5e6eb; border-radius:14px; padding:28px 32px; max-width:480px; box-shadow:0 6px 24px rgba(0,0,0,.05); }
+  h1 { margin:0 0 8px; font-size:20px; }
+  p { margin:8px 0; font-size:14px; line-height:1.7; color:#4e5969; }
+  code { background:#f2f3f5; padding:2px 6px; border-radius:4px; font-size:12px; }
+  .v { color:#165dff; font-weight:600; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>印花工作台 · 在线更新源</h1>
+  <p>当前稳定版本 <span class="v" id="v">读取中…</span></p>
+  <p>这个地址只给软件自己检查更新用。更新清单在 <code>update.json</code>，补丁包按清单里的文件名下载。</p>
+  <p>不要手动覆盖文件，请在软件设置里点「检查更新」。</p>
+</div>
+<script>
+fetch('update.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{document.getElementById('v').textContent='v'+j.latest}).catch(()=>{document.getElementById('v').textContent='读取失败'})
+</script>
+</body>
+</html>
