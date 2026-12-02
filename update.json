@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.1.25",
+  "latest": "1.1.26",
   "channel": "stable",
-  "publishedAt": "2026-12-02T03:34:36.537Z",
-  "notes": "修复套图沿用参考人像表情（母版方括号段没被剥离，新增末尾覆盖式约束）；单据入库可选库存账里数量为0的印花；套图新增六组提示词约束开关与可编辑文本。数据库升到v16。",
+  "publishedAt": "2026-12-02T04:12:47.000Z",
+  "notes": "在线更新源切换到 GitHub 仓库 Yanxizao0619/Printwork，软件内置下载 TOKEN；原 WorkBuddy 托管源保留兜底。1.1.25 的套图表情解锁、0 库存印花可选、六组约束开关一并保留。",
   "packages": [
     {
-      "version": "1.1.25",
-      "file": "patch-1.1.25.zip",
-      "sha256": "1318aa8d36db7e3ff2ba7d5cd2b2a36f123f1a8cac56fd65d5e36045bdc7ed90",
-      "bytes": 22481444,
+      "version": "1.1.26",
+      "file": "patch-1.1.26.zip",
+      "sha256": "78e0228c4f6d6574ec9d71934876ebe301c3a60d5dc87a80d66541b4750d8dd2",
+      "bytes": 22482388,
       "kind": "asar"
     }
   ]
