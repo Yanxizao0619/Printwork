@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.1.26",
+  "latest": "1.1.27",
   "channel": "stable",
-  "publishedAt": "2026-12-02T04:12:47.000Z",
-  "notes": "在线更新源切换到 GitHub 仓库 Yanxizao0619/Printwork，软件内置下载 TOKEN；原 WorkBuddy 托管源保留兜底。1.1.25 的套图表情解锁、0 库存印花可选、六组约束开关一并保留。从 1.1.25 升级需先在设置里把更新源改成 GitHub raw 地址，或手动打一次本补丁；升到 1.1.26 后默认走 GitHub。",
+  "publishedAt": "2026-12-02T08:35:29.000Z",
+  "notes": "AI 换衣新增 FASHN 高质量可选档；详情抽屉右滑、自动底色与速览底色同步；印花卡片库存角标；单据卡片式展开；选款新增最近变动排序；成衣预览大图选印花；图库体检改名资产工作台并扩为六页签；套图角度中文化+自动英译+每角度表情；模特与场景选项扩到 20+。",
   "packages": [
     {
-      "version": "1.1.26",
-      "file": "patch-1.1.26.zip",
-      "sha256": "78e0228c4f6d6574ec9d71934876ebe301c3a60d5dc87a80d66541b4750d8dd2",
-      "bytes": 22482388,
+      "version": "1.1.27",
+      "file": "patch-1.1.27.zip",
+      "sha256": "3c4705242c9dbaa49d68f36e8b6ae312bd30d436cb038706ec2adc3f1ef716e6",
+      "bytes": 22564818,
       "kind": "asar"
     }
   ]
