@@ -4,7 +4,7 @@
   "latest": "1.1.26",
   "channel": "stable",
   "publishedAt": "2026-12-02T04:12:47.000Z",
-  "notes": "在线更新源切换到 GitHub 仓库 Yanxizao0619/Printwork，软件内置下载 TOKEN；原 WorkBuddy 托管源保留兜底。1.1.25 的套图表情解锁、0 库存印花可选、六组约束开关一并保留。",
+  "notes": "在线更新源切换到 GitHub 仓库 Yanxizao0619/Printwork，软件内置下载 TOKEN；原 WorkBuddy 托管源保留兜底。1.1.25 的套图表情解锁、0 库存印花可选、六组约束开关一并保留。从 1.1.25 升级需先在设置里把更新源改成 GitHub raw 地址，或手动打一次本补丁；升到 1.1.26 后默认走 GitHub。",
   "packages": [
     {
       "version": "1.1.26",
