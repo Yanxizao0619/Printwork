@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.1.44",
+  "latest": "1.1.45",
   "channel": "stable",
   "publishedAt": "2026-12-03T17:08:00.000Z",
   "notes": "修复在线更新源连接超时：清单 5 源并行探测（实测 408ms，原最坏 100s），下载与清单源解耦、统一 CDN 优先（实测 9.4s），双哈希校验保持。",
   "packages": [
     {
-      "version": "1.1.44",
-      "file": "patch-1.1.44.zip",
-      "sha256": "3e0cf2730845f4284abd86d23ece215ade657e08ee5c9dab00a0a440b1d5a74c",
-      "bytes": 6020288,
+      "version": "1.1.45",
+      "file": "patch-1.1.45.zip",
+      "sha256": "ccd29e2326498e5acc5b9fecc2f482b978bc2ae103fcc21b94b849e49a3fb6db",
+      "bytes": 6020285,
       "kind": "asar-zip",
-      "zipSha256": "ea17b778503e55522afef6d0eccff87c1922d2dbe649d829fc7ec5eff480844d"
+      "zipSha256": "7e51f7287090f7f1d2aca1933d60c0d7712601dd3126320d5388b9049ade3277"
     }
   ]
 }
