@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.1.43",
+  "latest": "1.1.44",
   "channel": "stable",
-  "publishedAt": "2026-12-03T13:15:00.000Z",
-  "notes": "送去排版的尺寸改为同步原图：按原图像素 ÷ 画布 DPI × 2.54 换算物理尺寸，不再统一压成 5cm。没调过的图按原图，手动调过的仍用记忆值。",
+  "publishedAt": "2026-12-03T17:08:00.000Z",
+  "notes": "修复在线更新源连接超时：清单 5 源并行探测（实测 408ms，原最坏 100s），下载与清单源解耦、统一 CDN 优先（实测 9.4s），双哈希校验保持。",
   "packages": [
     {
-      "version": "1.1.43",
-      "file": "patch-1.1.43.zip",
-      "sha256": "9779efb67864c466a02306dbfa285aa165ddc8d5ff9d2e4700cee657d2bc985e",
-      "bytes": 6019774,
+      "version": "1.1.44",
+      "file": "patch-1.1.44.zip",
+      "sha256": "3e0cf2730845f4284abd86d23ece215ade657e08ee5c9dab00a0a440b1d5a74c",
+      "bytes": 6020288,
       "kind": "asar-zip",
-      "zipSha256": "425a20e9584a865238029379e4b452abfbf236e635064c3587c5b11f4ccae4c7"
+      "zipSha256": "ea17b778503e55522afef6d0eccff87c1922d2dbe649d829fc7ec5eff480844d"
     }
   ]
 }
