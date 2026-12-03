@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.1.37",
+  "latest": "1.1.38",
   "channel": "stable",
-  "publishedAt": "2026-12-03T07:59:00.000Z",
-  "notes": "修复在线更新卡住：小补丁包优先走 GitHub API（实测 0.2–0.6 秒），失败快速切 jsdelivr / raw，单源超时从 180 秒降到 20 秒；每个源都做双哈希校验，CDN 旧缓存或篡改自动换源。本次改动的就是更新器，老版本需手动打一次补丁。",
+  "publishedAt": "2026-12-03T08:15:00.000Z",
+  "notes": "修复在线更新卡住：大文件改由独立 Node 子进程下载（实测 4.9–6.5 秒），绕开 Electron 主进程大响应体超时；CDN → blob → raw 快速切换，带时间戳防旧缓存，双哈希校验。改的是更新器本身，老版本请先手动打一次补丁。",
   "packages": [
     {
-      "version": "1.1.37",
-      "file": "patch-1.1.37.zip",
-      "sha256": "1cf7610f99b7a63a7a1bf916e4a782ed72393d39126f957b7669dad958948145",
-      "bytes": 5889626,
+      "version": "1.1.38",
+      "file": "patch-1.1.38.zip",
+      "sha256": "c2fa8e33f462ae3d06656d6aa7796097f584474a6f569462a88637b85d7cb097",
+      "bytes": 5890291,
       "kind": "asar-zip",
-      "zipSha256": "6b767f2306f72e6ab3edddc1aff82f2735596c12a69506b9d47e098496c715d1"
+      "zipSha256": "d130eff1187526bc7f6025bd8df8b561151ce5ac602591f1f3145674f3499794"
     }
   ]
 }
