@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.1.30",
+  "latest": "1.1.31",
   "channel": "stable",
-  "publishedAt": "2026-12-03T02:41:25.000Z",
-  "notes": "修复在线更新失败 fetch failed：更新请求改走 Chromium 网络栈（支持系统代理）；补丁改二进制流式下载；网络失败自动重试 3 次；报错给出具体原因；失败时提供手动下载入口。界面与业务逻辑无改动。",
+  "publishedAt": "2026-12-03T03:20:00.000Z",
+  "notes": "界面优化四项：字号层级重排（原本 14 档实际只有 7 个值，改成 13 档连续值、跨度 1.8 倍）；卡片改成「图 + 图下信息条」，名称不再压住图片底部；鼠标划过卡片不再整块抬起，只换描边与阴影；移到回收站改为 8 秒撤销、不再弹确认；空态文案按三种处境重写。业务逻辑无改动。",
   "packages": [
     {
-      "version": "1.1.30",
-      "file": "patch-1.1.30.zip",
-      "sha256": "83d1cc09cd29cdb68b1057dda7073a9a2d598ea829045a11abd50d196d9f90c0",
-      "bytes": 5855780,
+      "version": "1.1.31",
+      "file": "patch-1.1.31.zip",
+      "sha256": "98644dba36032b189e3d1bc842e5aea3ecbfb970b45a2608a5fde5c587e4d5d1",
+      "bytes": 5840434,
       "kind": "asar-zip",
-      "zipSha256": "4042f6fac062dddb1dd207ba2e02342fb1cb7e0569d5c36d57bd9e49adb436dd"
+      "zipSha256": "44840a3d1ff20b5b332a0cae25c3979a08ee9ab4ceb737b1d23b5509e672fe7a"
     }
   ]
 }
