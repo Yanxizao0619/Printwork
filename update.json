@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.1.42",
+  "latest": "1.1.43",
   "channel": "stable",
-  "publishedAt": "2026-12-03T12:53:00.000Z",
-  "notes": "修复卡片右键重命名失效（原生 prompt 在 Electron 里点了没反应），改为内置输入弹层；同步修复模特库/库存改名、新建子分类，16 处 alert 换 toast；另修 CDN 带时间戳参数 403 导致更新下载失败的问题。",
+  "publishedAt": "2026-12-03T13:15:00.000Z",
+  "notes": "送去排版的尺寸改为同步原图：按原图像素 ÷ 画布 DPI × 2.54 换算物理尺寸，不再统一压成 5cm。没调过的图按原图，手动调过的仍用记忆值。",
   "packages": [
     {
-      "version": "1.1.42",
-      "file": "patch-1.1.42.zip",
-      "sha256": "8d3337e6c773e64d14f2f7e599de58fb49450e8932b3e7d7229c52bc751873c8",
-      "bytes": 6019996,
+      "version": "1.1.43",
+      "file": "patch-1.1.43.zip",
+      "sha256": "9779efb67864c466a02306dbfa285aa165ddc8d5ff9d2e4700cee657d2bc985e",
+      "bytes": 6019774,
       "kind": "asar-zip",
-      "zipSha256": "9c3516506febe0034831cf7e181785158c9130fada00040a1bbd7150ad5f4bfa"
+      "zipSha256": "425a20e9584a865238029379e4b452abfbf236e635064c3587c5b11f4ccae4c7"
     }
   ]
 }
