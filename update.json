@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.1.38",
+  "latest": "1.1.39",
   "channel": "stable",
-  "publishedAt": "2026-12-03T08:15:00.000Z",
-  "notes": "修复在线更新卡住：大文件改由独立 Node 子进程下载（实测 4.9–6.5 秒），绕开 Electron 主进程大响应体超时；CDN → blob → raw 快速切换，带时间戳防旧缓存，双哈希校验。改的是更新器本身，老版本请先手动打一次补丁。",
+  "publishedAt": "2026-12-03T09:56:00.000Z",
+  "notes": "界面优化 6 项：AI 试穿下拉滚动不再消失；设置 AI 与已有备份默认折叠；标签治理迁至资产工作台；顶栏精简（路径/设置/撤销/日志）；侧栏新增操作日志入口并合并撤销；标题旁不显示库路径。另附全新 PWB 应用图标，需完整安装包才替换 exe 图标。",
   "packages": [
     {
-      "version": "1.1.38",
-      "file": "patch-1.1.38.zip",
-      "sha256": "c2fa8e33f462ae3d06656d6aa7796097f584474a6f569462a88637b85d7cb097",
-      "bytes": 5890291,
+      "version": "1.1.39",
+      "file": "patch-1.1.39.zip",
+      "sha256": "6965a68824944dee9f6ec459d9437c32bb8684fb12dfa59c9b66f936e5c6bc4c",
+      "bytes": 5890950,
       "kind": "asar-zip",
-      "zipSha256": "d130eff1187526bc7f6025bd8df8b561151ce5ac602591f1f3145674f3499794"
+      "zipSha256": "8a9600c9893f2e0cc37a0ac327f0c1c79bd787d6f5ab97c1e47edd67e4e5405b"
     }
   ]
 }
