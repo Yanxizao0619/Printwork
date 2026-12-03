@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.1.29",
+  "latest": "1.1.30",
   "channel": "stable",
-  "publishedAt": "2026-12-03T02:26:07.000Z",
-  "notes": "Apple 风格改版：纸白/深空配色、胶囊按钮、16px 卡片圆角、发丝线边框；抽屉/浮层/提示条动效全套上，设置可关；默认浅色，旧主题一次性迁移；卡片图片自动底色与全部业务逻辑未改动。",
+  "publishedAt": "2026-12-03T02:41:25.000Z",
+  "notes": "修复在线更新失败 fetch failed：更新请求改走 Chromium 网络栈（支持系统代理）；补丁改二进制流式下载；网络失败自动重试 3 次；报错给出具体原因；失败时提供手动下载入口。界面与业务逻辑无改动。",
   "packages": [
     {
-      "version": "1.1.29",
-      "file": "patch-1.1.29.zip",
-      "sha256": "80d613a74e4b96fc7eb4f8636269720984e05669757eca4cd898ac19b39fc795",
-      "bytes": 5855566,
+      "version": "1.1.30",
+      "file": "patch-1.1.30.zip",
+      "sha256": "83d1cc09cd29cdb68b1057dda7073a9a2d598ea829045a11abd50d196d9f90c0",
+      "bytes": 5855780,
       "kind": "asar-zip",
-      "zipSha256": "dcf257b4b378a82847ba9f5f15b35fddad72e8d4ec42da22c790e33c9e984a52"
+      "zipSha256": "4042f6fac062dddb1dd207ba2e02342fb1cb7e0569d5c36d57bd9e49adb436dd"
     }
   ]
 }
