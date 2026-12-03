@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.1.36",
+  "latest": "1.1.37",
   "channel": "stable",
-  "publishedAt": "2026-12-03T07:25:00.000Z",
-  "notes": "选项扩容第二批：地域/眼镜/美瞳/妆容/姿势/服装类型/上装/下装/鞋/袜/包各 50 项，神态类按语义上限保留；拍摄场景扩到 50 类，背景/光线/机位/氛围/道具各 50 项共享池。修正下装误放整装款、配饰护目镜重复、「自动判断」误送翻译，以及三处遗留类型错误。",
+  "publishedAt": "2026-12-03T07:59:00.000Z",
+  "notes": "修复在线更新卡住：小补丁包优先走 GitHub API（实测 0.2–0.6 秒），失败快速切 jsdelivr / raw，单源超时从 180 秒降到 20 秒；每个源都做双哈希校验，CDN 旧缓存或篡改自动换源。本次改动的就是更新器，老版本需手动打一次补丁。",
   "packages": [
     {
-      "version": "1.1.36",
-      "file": "patch-1.1.36.zip",
-      "sha256": "7a8e9afcbcaaca48df675afd083b8953b8462cde59e410540bbf68e0619b76d7",
-      "bytes": 5889998,
+      "version": "1.1.37",
+      "file": "patch-1.1.37.zip",
+      "sha256": "f061c47e3b59012a9c6327292655d81f3de558e1ccd02987cae061613d596e6f",
+      "bytes": 5889557,
       "kind": "asar-zip",
-      "zipSha256": "faa395f5a643833c426afed4c273c74bc6675ce55d86e38ce0af03db305328ad"
+      "zipSha256": "312a156a86554fadd2b878a5714b3423585c84a5adfd87810b7d7b0271abe472"
     }
   ]
 }
