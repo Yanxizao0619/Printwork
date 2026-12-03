@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.1.40",
+  "latest": "1.1.41",
   "channel": "stable",
-  "publishedAt": "2026-12-03T10:22:00.000Z",
-  "notes": "图标同步：首页左上角品牌图标换成 PWB 玻璃字母；Alt+Tab 窗口图标 resources/icon.png 同步更新；引导页与托盘图标一并换成新版。功能逻辑不变。",
+  "publishedAt": "2026-12-03T12:53:00.000Z",
+  "notes": "修复卡片右键重命名失效：window.prompt 在 Electron 里点了没反应，改为内置输入弹层（回车提交/Esc 取消）。同步修复模特库改名、库存改名、新建子分类，并把 16 处 alert 换成内置 toast。",
   "packages": [
     {
-      "version": "1.1.40",
-      "file": "patch-1.1.40.zip",
-      "sha256": "5477af3423737fc08efb54d07e6607eb362888e2d014eda449a35fb433b65cf7",
-      "bytes": 6018794,
+      "version": "1.1.41",
+      "file": "patch-1.1.41.zip",
+      "sha256": "7e7b41f794f39bf43b64e43dcbe0951e341e320de85b375e756c9d277f4c2b4d",
+      "bytes": 6019707,
       "kind": "asar-zip",
-      "zipSha256": "0ed00ff865801e36ca51c642fd604e197df94e0c8c912e17ec66a5ad66591a88"
+      "zipSha256": "9e280089eeb367f0d7b064c80c7c621d3e2e95425effceaee0cd470762dba173"
     }
   ]
 }
