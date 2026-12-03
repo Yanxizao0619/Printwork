@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.1.28",
+  "latest": "1.1.29",
   "channel": "stable",
-  "publishedAt": "2026-12-02T10:06:48.000Z",
-  "notes": "印花卡片库存角标可见；大图选印花与窄栏按钮全面适配；顶部分类下拉可直接新建；筛选拆成印花库浮层(用)+资产工作台页签(管)；侧栏只留导航与底部设置；设置说明改小问号。",
+  "publishedAt": "2026-12-03T02:26:07.000Z",
+  "notes": "Apple 风格改版：纸白/深空配色、胶囊按钮、16px 卡片圆角、发丝线边框；抽屉/浮层/提示条动效全套上，设置可关；默认浅色，旧主题一次性迁移；卡片图片自动底色与全部业务逻辑未改动。",
   "packages": [
     {
-      "version": "1.1.28",
-      "file": "patch-1.1.28.zip",
-      "sha256": "94e1fa59aad18b59690fd0fdd1eaf2c6ed9f261036266414aad3754583ba0a79",
-      "bytes": 5853798,
+      "version": "1.1.29",
+      "file": "patch-1.1.29.zip",
+      "sha256": "80d613a74e4b96fc7eb4f8636269720984e05669757eca4cd898ac19b39fc795",
+      "bytes": 22685669,
       "kind": "asar-zip",
-      "zipSha256": "9e40fecef29b309ffdba4e33048d055eff51ccca1e7003ed8f3152d0819297b0"
+      "zipSha256": "dcf257b4b378a82847ba9f5f15b35fddad72e8d4ec42da22c790e33c9e984a52"
     }
   ]
 }
