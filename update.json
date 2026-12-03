@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.1.39",
+  "latest": "1.1.40",
   "channel": "stable",
-  "publishedAt": "2026-12-03T09:56:00.000Z",
-  "notes": "界面优化 6 项：AI 试穿下拉滚动不再消失；设置 AI 与已有备份默认折叠；标签治理迁至资产工作台；顶栏精简（路径/设置/撤销/日志）；侧栏新增操作日志入口并合并撤销；标题旁不显示库路径。另附全新 PWB 应用图标，需完整安装包才替换 exe 图标。",
+  "publishedAt": "2026-12-03T10:22:00.000Z",
+  "notes": "图标同步：首页左上角品牌图标换成 PWB 玻璃字母；Alt+Tab 窗口图标 resources/icon.png 同步更新；引导页与托盘图标一并换成新版。功能逻辑不变。",
   "packages": [
     {
-      "version": "1.1.39",
-      "file": "patch-1.1.39.zip",
-      "sha256": "6965a68824944dee9f6ec459d9437c32bb8684fb12dfa59c9b66f936e5c6bc4c",
-      "bytes": 5890950,
+      "version": "1.1.40",
+      "file": "patch-1.1.40.zip",
+      "sha256": "5477af3423737fc08efb54d07e6607eb362888e2d014eda449a35fb433b65cf7",
+      "bytes": 6018794,
       "kind": "asar-zip",
-      "zipSha256": "8a9600c9893f2e0cc37a0ac327f0c1c79bd787d6f5ab97c1e47edd67e4e5405b"
+      "zipSha256": "0ed00ff865801e36ca51c642fd604e197df94e0c8c912e17ec66a5ad66591a88"
     }
   ]
 }
