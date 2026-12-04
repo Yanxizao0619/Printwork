@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.1.45",
+  "latest": "1.2.0",
   "channel": "stable",
-  "publishedAt": "2026-12-03T17:08:00.000Z",
-  "notes": "修复在线更新源连接超时：清单 5 源并行探测（实测 408ms，原最坏 100s），下载与清单源解耦、统一 CDN 优先（实测 9.4s），双哈希校验保持。",
+  "publishedAt": "2026-12-04T03:56:00.000Z",
+  "notes": "升级方向 P0：本地视频服务（显存探测/模型管理/串行队列）+ 视频库；采集参考区（候选→勾选→确认入印花库/模特参考）。",
   "packages": [
     {
-      "version": "1.1.45",
-      "file": "patch-1.1.45.zip",
-      "sha256": "ccd29e2326498e5acc5b9fecc2f482b978bc2ae103fcc21b94b849e49a3fb6db",
-      "bytes": 6020285,
+      "version": "1.2.0",
+      "file": "patch-1.2.0.zip",
+      "sha256": "963a256374dacfe3b91815e4329a2ea27b8db25a02928a9ae283ab895774db37",
+      "bytes": 6036693,
       "kind": "asar-zip",
-      "zipSha256": "7e51f7287090f7f1d2aca1933d60c0d7712601dd3126320d5388b9049ade3277"
+      "zipSha256": "20a6c3b2c8c882d85c6e64e854c49ec0b884af43823aa2a98c5b4f460baaa770"
     }
   ]
 }
