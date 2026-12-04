@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.2.12",
+  "latest": "1.2.13",
   "channel": "stable",
-  "publishedAt": "2026-12-04T10:15:00.000Z",
-  "notes": "紧急修 LTX-Video 2B 下载：原通配符把整个仓库 236GB 都拉进来了且缺推理脚本；改为精确 2B 权重+文本编码器约 24GB，随包释放官方推理代码与 6GB 显卡配置。",
+  "publishedAt": "2026-12-04T10:22:00.000Z",
+  "notes": "视频模型存放位置可自定义（填绝对路径或浏览选择），保存并重启视频服务后新下载写到指定盘；留空恢复默认。配合 1.2.12 精确清单，LTX 2B 约 24GB。",
   "packages": [
     {
-      "version": "1.2.12",
-      "file": "patch-1.2.12.zip",
-      "sha256": "327ed921a09ae8473ade3d239d013e883dc5610876128129a1e99331fd680c10",
-      "bytes": 6155887,
+      "version": "1.2.13",
+      "file": "patch-1.2.13.zip",
+      "sha256": "8e524936980c1b7c8a1ca227d837f73e239282ca7f99c79bd78a542617908e96",
+      "bytes": 6156534,
       "kind": "asar-zip",
-      "zipSha256": "766c89a13b268236bc4da74e094749c758f7fd54903eedfa399fea974777e603"
+      "zipSha256": "087549ccd1a731f9045a4abbd19b07887f0e2948b63b4e3b07d404d493c02e2b"
     }
   ]
 }
