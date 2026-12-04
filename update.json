@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.2.3",
+  "latest": "1.2.4",
   "channel": "stable",
-  "publishedAt": "2026-12-04T04:24:00.000Z",
-  "notes": "视频防崩提示词模板与角色锁定词；分段质量抽检失败自动切保守模板重试并记录质量分。",
+  "publishedAt": "2026-12-04T04:34:00.000Z",
+  "notes": "P5 视频超分：GitHub 临时直链 + video-enhance，费用二次确认，结果回写视频库并自动清理远端。",
   "packages": [
     {
-      "version": "1.2.3",
-      "file": "patch-1.2.3.zip",
-      "sha256": "ac70fdb72168a69fc900a36b68205ad44b11c8929655046cce64472e06d3d598",
-      "bytes": 6047032,
+      "version": "1.2.4",
+      "file": "patch-1.2.4.zip",
+      "sha256": "debed29a5a546d455aa759d6c7eb0a383e2faa35656e2d5c59256eaf3cac8c48",
+      "bytes": 6051277,
       "kind": "asar-zip",
-      "zipSha256": "fd49f7ac58234068f9333b00f1b74b9697a7210dea81a96fcaf37749bf3c32d4"
+      "zipSha256": "9b9986c70bad5d8634ee60cdb71a250a5e43a27e94d5b91d49f604d908400672"
     }
   ]
 }
