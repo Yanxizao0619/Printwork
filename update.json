@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.2.17",
+  "latest": "1.2.18",
   "channel": "stable",
-  "publishedAt": "2026-12-04T15:40:00.000Z",
-  "notes": "图生视频内置稳定约束：只写动作，自动拼上镜头锁定/首帧身份服装场景锁定/自然微动/真实质感，并清洗垃圾词与运镜词；默认时长 4 秒；出片后自动抽帧质检打分（不自动重跑）。实测稳定度 82→91、脸 72→88。",
+  "publishedAt": "2026-12-04T16:58:00.000Z",
+  "notes": "模特生图与套图内置真实感硬约束：解剖比例/配饰锚定/背景按场景分流/噪点画质/去AI感五组（可关可改），套图加跨图一致锁；三组实测新约束3胜1负。",
   "packages": [
     {
-      "version": "1.2.17",
-      "file": "patch-1.2.17.zip",
-      "sha256": "d845dd90cd0e42568afaff5236f4a51f8657a47f4eb33ff2dfe4f331c02af122",
-      "bytes": 6175141,
+      "version": "1.2.18",
+      "file": "patch-1.2.18.zip",
+      "sha256": "c37b8bdef080c6a75c586d77385d384b9c6bd5fcaaebea3d4ced8cbc1b70a038",
+      "bytes": 6178859,
       "kind": "asar-zip",
-      "zipSha256": "198eacffc278e3e3dfef9d86e60fd36af7fa911734931888e0e0c6979a2d01a4"
+      "zipSha256": "5c1079cd85a172f298552eaecaf87e2dba82d3b070d0a40baf80fa37c1a1e06f"
     }
   ]
 }
