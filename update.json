@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.2.14",
+  "latest": "1.2.15",
   "channel": "stable",
-  "publishedAt": "2026-12-04T11:40:00.000Z",
-  "notes": "修模型下载因当前 Python 缺 huggingface_hub 而失败：缺模块时自动装到软件私有 py-deps 目录，再继续下载；pip 默认阿里云镜像，可用 PIP_INDEX_URL 覆盖。",
+  "publishedAt": "2026-12-04T12:02:00.000Z",
+  "notes": "修下载模型时关掉设置再打开看不到进度：从服务队列认领仍在运行的任务，继续显示最新进度。",
   "packages": [
     {
-      "version": "1.2.14",
-      "file": "patch-1.2.14.zip",
-      "sha256": "dcf532a870fb76591a54ee50a28efe9c8a8987ed1d3ed2eccf45e482802e2926",
-      "bytes": 6156798,
+      "version": "1.2.15",
+      "file": "patch-1.2.15.zip",
+      "sha256": "f0e6dee6d11f231c11e1e88d8f73f6009c0ae717d50b009390b28dbb468aad7d",
+      "bytes": 6156784,
       "kind": "asar-zip",
-      "zipSha256": "667e64ff21ce5bf51c031ea0cd1cc46fb5b663269164c4ac4c7c65f70af546bb"
+      "zipSha256": "229fd6aca2c518c5e21b154c80629925598eb43f903970ccbc0f4e8be5849f1b"
     }
   ]
 }
