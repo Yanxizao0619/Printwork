@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.2.11",
+  "latest": "1.2.12",
   "channel": "stable",
-  "publishedAt": "2026-12-04T09:10:00.000Z",
-  "notes": "修视频模型下载（hf-mirror 镜像、超时人话提示、进度条只显示一行）、参考区从卡片拖框、内置浏览器采集改为手动识别当前页大图并勾选加入参考区，悬浮窗统一UI并放大。",
+  "publishedAt": "2026-12-04T10:15:00.000Z",
+  "notes": "紧急修 LTX-Video 2B 下载：原通配符把整个仓库 236GB 都拉进来了且缺推理脚本；改为精确 2B 权重+文本编码器约 24GB，随包释放官方推理代码与 6GB 显卡配置。",
   "packages": [
     {
-      "version": "1.2.11",
-      "file": "patch-1.2.11.zip",
-      "sha256": "026d3a317b67f9b72911ebe2f3ce896b319e77c7d286f018d8fbd0f4f8b2e56a",
-      "bytes": 6081623,
+      "version": "1.2.12",
+      "file": "patch-1.2.12.zip",
+      "sha256": "327ed921a09ae8473ade3d239d013e883dc5610876128129a1e99331fd680c10",
+      "bytes": 6155887,
       "kind": "asar-zip",
-      "zipSha256": "3b7df3931a66fb185f80bf239a7136308f3e6cf8d2e9066664952e4d7714170a"
+      "zipSha256": "766c89a13b268236bc4da74e094749c758f7fd54903eedfa399fea974777e603"
     }
   ]
 }
