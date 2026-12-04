@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.2.13",
+  "latest": "1.2.14",
   "channel": "stable",
-  "publishedAt": "2026-12-04T10:22:00.000Z",
-  "notes": "视频模型存放位置可自定义（填绝对路径或浏览选择），保存并重启视频服务后新下载写到指定盘；留空恢复默认。配合 1.2.12 精确清单，LTX 2B 约 24GB。",
+  "publishedAt": "2026-12-04T11:40:00.000Z",
+  "notes": "修模型下载因当前 Python 缺 huggingface_hub 而失败：缺模块时自动装到软件私有 py-deps 目录，再继续下载；pip 默认阿里云镜像，可用 PIP_INDEX_URL 覆盖。",
   "packages": [
     {
-      "version": "1.2.13",
-      "file": "patch-1.2.13.zip",
-      "sha256": "8e524936980c1b7c8a1ca227d837f73e239282ca7f99c79bd78a542617908e96",
-      "bytes": 6156534,
+      "version": "1.2.14",
+      "file": "patch-1.2.14.zip",
+      "sha256": "dcf532a870fb76591a54ee50a28efe9c8a8987ed1d3ed2eccf45e482802e2926",
+      "bytes": 6156798,
       "kind": "asar-zip",
-      "zipSha256": "087549ccd1a731f9045a4abbd19b07887f0e2948b63b4e3b07d404d493c02e2b"
+      "zipSha256": "667e64ff21ce5bf51c031ea0cd1cc46fb5b663269164c4ac4c7c65f70af546bb"
     }
   ]
 }
