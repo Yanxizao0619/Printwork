@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.2.16",
+  "latest": "1.2.17",
   "channel": "stable",
-  "publishedAt": "2026-12-04T12:30:00.000Z",
-  "notes": "图生视频新增「聚合网 AI」云端引擎（默认 MiniMax H3，4-15 秒带音频、按秒计费、生成前确认费用）；设置页新增 AI 视频分区，可检测连接、选模型/档位/时长。",
+  "publishedAt": "2026-12-04T15:40:00.000Z",
+  "notes": "图生视频内置稳定约束：只写动作，自动拼上镜头锁定/首帧身份服装场景锁定/自然微动/真实质感，并清洗垃圾词与运镜词；默认时长 4 秒；出片后自动抽帧质检打分（不自动重跑）。实测稳定度 82→91、脸 72→88。",
   "packages": [
     {
-      "version": "1.2.16",
-      "file": "patch-1.2.16.zip",
-      "sha256": "5f276c86bc9bb56585173cddeae3acb2be61cd0bf4a11f7062423fe7658d499a",
-      "bytes": 6170213,
+      "version": "1.2.17",
+      "file": "patch-1.2.17.zip",
+      "sha256": "d845dd90cd0e42568afaff5236f4a51f8657a47f4eb33ff2dfe4f331c02af122",
+      "bytes": 6175141,
       "kind": "asar-zip",
-      "zipSha256": "d92cd3bcbb3c66792c88486f673baae23519226f6b73a9b650f8e11c73f208ab"
+      "zipSha256": "198eacffc278e3e3dfef9d86e60fd36af7fa911734931888e0e0c6979a2d01a4"
     }
   ]
 }
