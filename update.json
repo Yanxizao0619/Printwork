@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.2.15",
+  "latest": "1.2.16",
   "channel": "stable",
-  "publishedAt": "2026-12-04T12:02:00.000Z",
-  "notes": "修下载模型时关掉设置再打开看不到进度：从服务队列认领仍在运行的任务，继续显示最新进度。",
+  "publishedAt": "2026-12-04T12:30:00.000Z",
+  "notes": "图生视频新增「聚合网 AI」云端引擎（默认 MiniMax H3，4-15 秒带音频、按秒计费、生成前确认费用）；设置页新增 AI 视频分区，可检测连接、选模型/档位/时长。",
   "packages": [
     {
-      "version": "1.2.15",
-      "file": "patch-1.2.15.zip",
-      "sha256": "f0e6dee6d11f231c11e1e88d8f73f6009c0ae717d50b009390b28dbb468aad7d",
-      "bytes": 6156784,
+      "version": "1.2.16",
+      "file": "patch-1.2.16.zip",
+      "sha256": "5f276c86bc9bb56585173cddeae3acb2be61cd0bf4a11f7062423fe7658d499a",
+      "bytes": 6170213,
       "kind": "asar-zip",
-      "zipSha256": "229fd6aca2c518c5e21b154c80629925598eb43f903970ccbc0f4e8be5849f1b"
+      "zipSha256": "d92cd3bcbb3c66792c88486f673baae23519226f6b73a9b650f8e11c73f208ab"
     }
   ]
 }
