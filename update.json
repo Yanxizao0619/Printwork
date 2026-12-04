@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.2.0",
+  "latest": "1.2.1",
   "channel": "stable",
-  "publishedAt": "2026-12-04T03:56:00.000Z",
-  "notes": "升级方向 P0：本地视频服务（显存探测/模型管理/串行队列）+ 视频库；采集参考区（候选→勾选→确认入印花库/模特参考）。",
+  "publishedAt": "2026-12-04T04:08:00.000Z",
+  "notes": "P1 单段 5 秒图生视频链路打通；参考区/视频库移到左侧栏，模型下载移到设置页。",
   "packages": [
     {
-      "version": "1.2.0",
-      "file": "patch-1.2.0.zip",
-      "sha256": "963a256374dacfe3b91815e4329a2ea27b8db25a02928a9ae283ab895774db37",
-      "bytes": 6036693,
+      "version": "1.2.1",
+      "file": "patch-1.2.1.zip",
+      "sha256": "d3605a35fcdea87fe8880ae5de6b9badb9da5d99e179bc85d022a86e967932b6",
+      "bytes": 6041096,
       "kind": "asar-zip",
-      "zipSha256": "20a6c3b2c8c882d85c6e64e854c49ec0b884af43823aa2a98c5b4f460baaa770"
+      "zipSha256": "729a0ec5b1199025d9ae38491bf8fe484d680987492c74088ad715e4bf246dd8"
     }
   ]
 }
