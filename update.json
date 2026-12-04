@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.2.1",
+  "latest": "1.2.2",
   "channel": "stable",
-  "publishedAt": "2026-12-04T04:08:00.000Z",
-  "notes": "P1 单段 5 秒图生视频链路打通；参考区/视频库移到左侧栏，模型下载移到设置页。",
+  "publishedAt": "2026-12-04T04:15:00.000Z",
+  "notes": "P2 15 秒视频：3×5 秒分段、末帧续接、0.3 秒交叉淡化、24fps 补帧、自动入库。",
   "packages": [
     {
-      "version": "1.2.1",
-      "file": "patch-1.2.1.zip",
-      "sha256": "d3605a35fcdea87fe8880ae5de6b9badb9da5d99e179bc85d022a86e967932b6",
-      "bytes": 6041096,
+      "version": "1.2.2",
+      "file": "patch-1.2.2.zip",
+      "sha256": "ba6ec1125c337769e9ee31585f9720f25a61729487507cbdddcdce3392c9e72e",
+      "bytes": 6043498,
       "kind": "asar-zip",
-      "zipSha256": "729a0ec5b1199025d9ae38491bf8fe484d680987492c74088ad715e4bf246dd8"
+      "zipSha256": "eacfe3ef0e97739302f79d2de1e540c12eecaed983498d30ae650129a7289c0b"
     }
   ]
 }
