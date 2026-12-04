@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.2.8",
+  "latest": "1.2.9",
   "channel": "stable",
-  "publishedAt": "2026-12-04T05:28:00.000Z",
-  "notes": "方向二 P3/P4/P5：srcset 取原图与站点噪声过滤、候选自动抠图（带质量门槛）、phash 去重与质量打分排序。",
+  "publishedAt": "2026-12-04T05:45:00.000Z",
+  "notes": "视频库收尾：删除改可还原（最近删除/还原/彻底删除）、导出无水印 MP4、抽帧回存成片库、按收藏/已超分/服装筛选。",
   "packages": [
     {
-      "version": "1.2.8",
-      "file": "patch-1.2.8.zip",
-      "sha256": "feeb27c172628783a1226f605bdbbc79fe0fdb8aac697978e20eafc07de6c666",
-      "bytes": 6069179,
+      "version": "1.2.9",
+      "file": "patch-1.2.9.zip",
+      "sha256": "51a61693bedb30280cdeeffd401fc678380410e53110e6928b567744541bcd1f",
+      "bytes": 6072019,
       "kind": "asar-zip",
-      "zipSha256": "fbadc10d58639ad1fac09118514f55ecafa2f201a608b4805b0afe49d9bc58e3"
+      "zipSha256": "b0d2e4fc272607d6e77d3dd5111b498d690e610e10fc6d2b4fc3e59c1aaf5b0c"
     }
   ]
 }
