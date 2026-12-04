@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.2.9",
+  "latest": "1.2.10",
   "channel": "stable",
-  "publishedAt": "2026-12-04T05:45:00.000Z",
-  "notes": "视频库收尾：删除改可还原（最近删除/还原/彻底删除）、导出无水印 MP4、抽帧回存成片库、按收藏/已超分/服装筛选。",
+  "publishedAt": "2026-12-04T09:00:00.000Z",
+  "notes": "模型安装进度条、参考区框选、模特成片直接做视频（AI 写提示词+进度）、采集悬浮监控窗与暂停/撤图、留作模特参考直接建档案、参考区下拉精简与复用印花库抠图工作台。",
   "packages": [
     {
-      "version": "1.2.9",
-      "file": "patch-1.2.9.zip",
-      "sha256": "51a61693bedb30280cdeeffd401fc678380410e53110e6928b567744541bcd1f",
-      "bytes": 6072019,
+      "version": "1.2.10",
+      "file": "patch-1.2.10.zip",
+      "sha256": "86d696699b92aa4530167d82ea377a9c60f478224ac5e2ee5d5f813405ad7e66",
+      "bytes": 6079936,
       "kind": "asar-zip",
-      "zipSha256": "b0d2e4fc272607d6e77d3dd5111b498d690e610e10fc6d2b4fc3e59c1aaf5b0c"
+      "zipSha256": "c797111ae34aa9e53b19f673a15b8cd3f1bb806fbb858c02f477c50b54d1d451"
     }
   ]
 }
