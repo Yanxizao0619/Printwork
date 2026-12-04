@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.2.5",
+  "latest": "1.2.6",
   "channel": "stable",
-  "publishedAt": "2026-12-04T04:50:00.000Z",
-  "notes": "P6 ComfyUI 高级模式：一键切换、本机检测、缺节点人话提示、API 工作流提交与回写。",
+  "publishedAt": "2026-12-04T04:58:00.000Z",
+  "notes": "方向二 P1 浏览器采集插件：右键/弹窗单图快收候选到参考区，本地令牌服务与设置入口。",
   "packages": [
     {
-      "version": "1.2.5",
-      "file": "patch-1.2.5.zip",
-      "sha256": "045f9fd644bb81df1398a110e174345fac2acf2764ed595635594ed3fd2b9465",
-      "bytes": 6054849,
+      "version": "1.2.6",
+      "file": "patch-1.2.6.zip",
+      "sha256": "493e631b459ae155b9cedf65cfa85b691312b940f809f2e7aca323afc481f861",
+      "bytes": 6059209,
       "kind": "asar-zip",
-      "zipSha256": "504afdbe5ee70a363de079669660476b86de520a8e8d6913ecf1559dffe5c6e0"
+      "zipSha256": "439a0ad0ace802ae007a3daaf2028c9198b663b2fbb1ca9652636a7e1446cb31"
     }
   ]
 }
