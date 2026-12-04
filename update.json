@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.2.2",
+  "latest": "1.2.3",
   "channel": "stable",
-  "publishedAt": "2026-12-04T04:15:00.000Z",
-  "notes": "P2 15 秒视频：3×5 秒分段、末帧续接、0.3 秒交叉淡化、24fps 补帧、自动入库。",
+  "publishedAt": "2026-12-04T04:24:00.000Z",
+  "notes": "视频防崩提示词模板与角色锁定词；分段质量抽检失败自动切保守模板重试并记录质量分。",
   "packages": [
     {
-      "version": "1.2.2",
-      "file": "patch-1.2.2.zip",
-      "sha256": "ba6ec1125c337769e9ee31585f9720f25a61729487507cbdddcdce3392c9e72e",
-      "bytes": 6043498,
+      "version": "1.2.3",
+      "file": "patch-1.2.3.zip",
+      "sha256": "ac70fdb72168a69fc900a36b68205ad44b11c8929655046cce64472e06d3d598",
+      "bytes": 6047032,
       "kind": "asar-zip",
-      "zipSha256": "eacfe3ef0e97739302f79d2de1e540c12eecaed983498d30ae650129a7289c0b"
+      "zipSha256": "fd49f7ac58234068f9333b00f1b74b9697a7210dea81a96fcaf37749bf3c32d4"
     }
   ]
 }
