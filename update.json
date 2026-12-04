@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.2.6",
+  "latest": "1.2.7",
   "channel": "stable",
-  "publishedAt": "2026-12-04T04:58:00.000Z",
-  "notes": "方向二 P1 浏览器采集插件：右键/弹窗单图快收候选到参考区，本地令牌服务与设置入口。",
+  "publishedAt": "2026-12-04T05:20:00.000Z",
+  "notes": "方向二 P2 内置浏览器采集：关键词批量、独立登录态、随机限速、验证码暂停与继续。",
   "packages": [
     {
-      "version": "1.2.6",
-      "file": "patch-1.2.6.zip",
-      "sha256": "493e631b459ae155b9cedf65cfa85b691312b940f809f2e7aca323afc481f861",
-      "bytes": 6059209,
+      "version": "1.2.7",
+      "file": "patch-1.2.7.zip",
+      "sha256": "451b87d20373b3c7f31d034b3d7c236efff5cf6ee1e993ef773507f1409391dc",
+      "bytes": 6065456,
       "kind": "asar-zip",
-      "zipSha256": "439a0ad0ace802ae007a3daaf2028c9198b663b2fbb1ca9652636a7e1446cb31"
+      "zipSha256": "87e271c1f939bcd08a256f6c3bddf1a64baf5e7e3eb5649fec3b1dc022106df7"
     }
   ]
 }
