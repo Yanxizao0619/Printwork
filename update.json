@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.2.18",
+  "latest": "1.2.19",
   "channel": "stable",
-  "publishedAt": "2026-12-04T16:58:00.000Z",
-  "notes": "模特生图与套图内置真实感硬约束：解剖比例/配饰锚定/背景按场景分流/噪点画质/去AI感五组（可关可改），套图加跨图一致锁；三组实测新约束3胜1负。",
+  "publishedAt": "2026-12-04T17:22:00.000Z",
+  "notes": "新增第6组「画面干净」：压噪点/斑驳/脏暗部/平色面浮噪，主体精细背景极简，带保纹理刹车句；同时删掉提示词里与干净冲突的胶片颗粒。实测干净4:0胜",
   "packages": [
     {
-      "version": "1.2.18",
-      "file": "patch-1.2.18.zip",
-      "sha256": "c37b8bdef080c6a75c586d77385d384b9c6bd5fcaaebea3d4ced8cbc1b70a038",
-      "bytes": 6178859,
+      "version": "1.2.19",
+      "file": "patch-1.2.19.zip",
+      "sha256": "b6affd5c5994236500178053efa1e9d0ccf83df69fe9be3bce42074102002678",
+      "bytes": 6179289,
       "kind": "asar-zip",
-      "zipSha256": "5c1079cd85a172f298552eaecaf87e2dba82d3b070d0a40baf80fa37c1a1e06f"
+      "zipSha256": "5425b7b665926db443e098559f1649a1306b4cc15a106cca3ba29e86dd88ff06"
     }
   ]
 }
