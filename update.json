@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.6",
+  "latest": "1.5.7",
   "channel": "stable",
-  "publishedAt": "2026-12-05T08:57:00.000Z",
-  "notes": "1.5.6：修复 CMYK PSD/PSB 通道未按 PSD 规范反相导致 PS 里图案发暗/反色；psd-tools 回读 RGB 与源值一致。请重新导出旧的 CMYK 文件。",
+  "publishedAt": "2026-12-05T09:40:00.000Z",
+  "notes": "1.5.7：修存档载入尺寸变成几千cm（像素当物理尺寸）；补充 CMYK 颜色偏浅的预期说明。",
   "packages": [
-    {"version": "1.5.6", "file": "patch-1.5.6.zip", "sha256": "656e9a8d142d475177d6ca13381bdba5f76cb37da4c4b834e73fde1b2b07c56b", "bytes": 6239380, "kind": "asar-zip", "zipSha256": "671657fa4cd065810188535667976c3737826f78818d0a7429b247184d8e4638"}
+    {"version": "1.5.7", "file": "patch-1.5.7.zip", "sha256": "a73e10787e36721c8729799ac5647a2372999aea273c37d96b8d90b366c5b8a1", "bytes": 6239762, "kind": "asar-zip", "zipSha256": "790232c79060422465bd91e566de2bbb7eec64425d2dd385b627a408c1b50453"}
   ]
 }
