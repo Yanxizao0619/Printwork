@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.9",
+  "latest": "1.5.10",
   "channel": "stable",
-  "publishedAt": "2026-12-05T10:28:40.000Z",
-  "notes": "1.5.9：修复 PSB 导出因失效图案报 ITEM_NOT_FOUND；存档完整保存/还原尺寸份数裁边待排列表；新增手动放入未排图案。",
+  "publishedAt": "2026-12-05T12:31:30.000Z",
+  "notes": "1.5.10：尺寸改按裁边后的内容宽度；支持四边连通纯色底识别；轮廓套排采用离散NFP式候选搜索，塞得更满。",
   "packages": [
-    {"version": "1.5.9", "file": "patch-1.5.9.zip", "sha256": "48b7b6caf50023b3bfd11ab50fc38e5087b3c3903968c950991441e32fcb5d9a", "bytes": 7517811, "kind": "asar-zip", "zipSha256": "adb88431160864571ff42e2e6e26a0e38b22fd6d2ce91a830ba4975cc80f7653"}
+    {"version": "1.5.10", "file": "patch-1.5.10.zip", "sha256": "d5afc393f1227873d28a47491f98794f3665f664fe54ddb509c1a075af1e1677", "bytes": 7518936, "kind": "asar-zip", "zipSha256": "5d129b406d5695e49cc1128b32d250272c474d980dbaf08a2953c4ff13872f98"}
   ]
 }
