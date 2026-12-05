@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.1",
+  "latest": "1.5.2",
   "channel": "stable",
-  "publishedAt": "2026-12-05T06:15:30.000Z",
-  "notes": "1.5.1：参考线也在画布内浅浅显示（淡蓝虚线，38% 透明），拖动时半透明；数值添加/等分/吸附/双击删除不变，导出 PSD 不含参考线。",
+  "publishedAt": "2026-12-05T06:36:00.000Z",
+  "notes": "1.5.2：参考线按画布尺寸分存并可锁定；使用分析加按对象反查；参考区可按批次清空；翻译词典加冲突覆盖确认；排版加快速对齐（画布/参考线/其他图案）。",
   "packages": [
-    {"version": "1.5.1", "file": "patch-1.5.1.zip", "sha256": "fbe34514bf6f59d9d319f7732c070584f2ea589545a7bb0778be4e3b3f4457d3", "bytes": 6229979, "kind": "asar-zip", "zipSha256": "ff60313cb9e4f6b9d36d22ccc5b7fc4e999063e8f88a4d38d41cc14d10dae927"}
+    {"version": "1.5.2", "file": "patch-1.5.2.zip", "sha256": "8c313a150fa828514b4f378ddb0d4c6358228aff673bf623a8cd8d0fa243a2c9", "bytes": 6234679, "kind": "asar-zip", "zipSha256": "a3629bf6fec33120e9ae07515d4206c8030d10579b572a905be771c0b6d139e9"}
   ]
 }
