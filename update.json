@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.4",
+  "latest": "1.5.5",
   "channel": "stable",
-  "publishedAt": "2026-12-05T07:23:00.000Z",
-  "notes": "1.5.4：大画布也能导 CMYK（流式写入，6850x18898 实测 2 秒）；新增导出格式 PSB/PSD/自动；修复载入存档后画布不显示图案与待排列表为空。",
+  "publishedAt": "2026-12-05T08:03:00.000Z",
+  "notes": "1.5.5：修复 CMYK PSD/PSB 因少写第5通道导致 Photoshop 报「意外地遇到文件尾」；加写入自检与 check-162 回归测试。请重新导出旧的 CMYK 文件。",
   "packages": [
-    {"version": "1.5.4", "file": "patch-1.5.4.zip", "sha256": "137c8317aeac88968a53e5dd1b649b7780c46abb162597fef6f721ef6ebd2599", "bytes": 6239447, "kind": "asar-zip", "zipSha256": "1a60be9c904bd2a0f78d5e6f3a0c46a946d0eccca4b80732c926aa373d5f2066"}
+    {"version": "1.5.5", "file": "patch-1.5.5.zip", "sha256": "047aaa24e323e3572af06c03f50e64fa96b8b039fc65c7db73a122b4792d6272", "bytes": 6239478, "kind": "asar-zip", "zipSha256": "c64894ee3df56a8a434cdeac47f2e04e9ed04b4ed6d4ffc81e239d0ef3d84315"}
   ]
 }
