@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.3",
+  "latest": "1.5.4",
   "channel": "stable",
-  "publishedAt": "2026-12-05T07:03:00.000Z",
-  "notes": "1.5.3：参考线拖动修为移动并加实时预览；PSD 导出可选 CMYK（无 ICC，公式近似）；排版可存档命名后一键载入；本版只发补丁。",
+  "publishedAt": "2026-12-05T07:23:00.000Z",
+  "notes": "1.5.4：大画布也能导 CMYK（流式写入，6850x18898 实测 2 秒）；新增导出格式 PSB/PSD/自动；修复载入存档后画布不显示图案与待排列表为空。",
   "packages": [
-    {"version": "1.5.3", "file": "patch-1.5.3.zip", "sha256": "d3490e78a65903adc6ff430576a803c1d0bdfcfec1f9f90b7290de77cf000e8d", "bytes": 6240697, "kind": "asar-zip", "zipSha256": "a485803485686d2b80c06c917a71ee0ec8a15350208d940031231ee4777fd7ba"}
+    {"version": "1.5.4", "file": "patch-1.5.4.zip", "sha256": "137c8317aeac88968a53e5dd1b649b7780c46abb162597fef6f721ef6ebd2599", "bytes": 6239447, "kind": "asar-zip", "zipSha256": "1a60be9c904bd2a0f78d5e6f3a0c46a946d0eccca4b80732c926aa373d5f2066"}
   ]
 }
