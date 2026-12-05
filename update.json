@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.10",
+  "latest": "1.5.11",
   "channel": "stable",
-  "publishedAt": "2026-12-05T12:31:30.000Z",
-  "notes": "1.5.10：尺寸改按裁边后的内容宽度；支持四边连通纯色底识别；轮廓套排采用离散NFP式候选搜索，塞得更满。",
+  "publishedAt": "2026-12-05T12:54:30.000Z",
+  "notes": "1.5.11：把套排识别出的纯色底真正抠成透明，修复画布和PSD里深色矩形互相压住的重叠。",
   "packages": [
-    {"version": "1.5.10", "file": "patch-1.5.10.zip", "sha256": "d5afc393f1227873d28a47491f98794f3665f664fe54ddb509c1a075af1e1677", "bytes": 7518936, "kind": "asar-zip", "zipSha256": "5d129b406d5695e49cc1128b32d250272c474d980dbaf08a2953c4ff13872f98"}
+    {"version": "1.5.11", "file": "patch-1.5.11.zip", "sha256": "1d00e626d3b2d9dd3866db25570ef8fb94e207801b2e9e50d9bb6f34f11ec3da", "bytes": 7518832, "kind": "asar-zip", "zipSha256": "4f6d47c710c21dba42058ada24c3019937f045c708d59aa988b4f0b8f9b1d482"}
   ]
 }
