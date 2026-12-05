@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.3.0",
+  "latest": "1.3.1",
   "channel": "stable",
-  "publishedAt": "2026-12-05T02:34:00.000Z",
-  "notes": "新增「标题器」：淘宝/1688/抖音/拼多多/小红书/速卖通按款式生成标题，手动取数+词库缓存，速卖通多语言与双向逐行翻译器，违禁词标红、历史可导出。",
+  "publishedAt": "2026-12-05T02:45:00.000Z",
+  "notes": "标题器历史新增筛选（平台/款号·成衣ID/时间：今天·近7天·近30天，可重置）；补齐实施方案里「按款号与时间可查」这一项，其余功能不变。",
   "packages": [
-    {"version": "1.3.0", "file": "patch-1.3.0.zip", "sha256": "df49d9aacb7685cbfce38b7d6298166a4e20374fb51c23c6c4c1d7e35868e042", "bytes": 6208813, "kind": "asar-zip", "zipSha256": "47edfa7a72843c3d98b3882440709f0342317b93f887e89914c34898e6cad650"}
+    {"version": "1.3.1", "file": "patch-1.3.1.zip", "sha256": "f3e9f3ee46c591658a1bbfdd8a516d50ed2f76b16d59ed2d133492d4451859f8", "bytes": 6207593, "kind": "asar-zip", "zipSha256": "e34fa2ef113d1ff46702d2b9ea38d3a779f435a4932eb0c952d94e678532935d"}
   ]
 }
