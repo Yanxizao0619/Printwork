@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.4.1",
+  "latest": "1.5.0",
   "channel": "stable",
-  "publishedAt": "2026-12-05T04:14:00.000Z",
-  "notes": "标题器 1.4.1：生成中加进度状态；修复成衣图空白；结果按平台+类型分别缓存（切回还在）；未收录词可AI补并逐条入词典（只补未收录片段，电商标题风格）；翻译器字号加大、译文改主文字色。",
+  "publishedAt": "2026-12-05T06:12:00.000Z",
+  "notes": "1.5.0：翻译器可框选任意字词让AI翻译并存入词典；参考区一键全部清空；资产使用分析点卡片改弹大卡（左图案右使用痕迹，新建使用日志）；排版画布加PS式参考线（标尺拖出/吸附/等分/数值添加）。",
   "packages": [
-    {"version": "1.4.1", "file": "patch-1.4.1.zip", "sha256": "328899d004272e2d1d0b9f31aa60998a3ed50aa6443e1a6b1fa654b22f17f78d", "bytes": 6225363, "kind": "asar-zip", "zipSha256": "639642ad6a111fbd94c9b5e407427d6d4b8f845fe80dc15b4106d1e9ddf9d625"}
+    {"version": "1.5.0", "file": "patch-1.5.0.zip", "sha256": "1aaa2c372f8333f96e5a6f3765d7647fde35d7af19611f8a4f6d0a4309d36998", "bytes": 6231877, "kind": "asar-zip", "zipSha256": "24156f0293c79945ce08faf58782ad3cbc2c87f116096828b542faeafa88b0b7"}
   ]
 }
