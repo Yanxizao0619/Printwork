@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.8",
+  "latest": "1.5.9",
   "channel": "stable",
-  "publishedAt": "2026-12-05T10:03:30.000Z",
-  "notes": "1.5.8：CMYK 按用户 PS 的 Japan Color 2001 Coated 转换并嵌入 ICC；用同图配对校准 LUT，颜色接近 PS 导出。",
+  "publishedAt": "2026-12-05T10:28:40.000Z",
+  "notes": "1.5.9：修复 PSB 导出因失效图案报 ITEM_NOT_FOUND；存档完整保存/还原尺寸份数裁边待排列表；新增手动放入未排图案。",
   "packages": [
-    {"version": "1.5.8", "file": "patch-1.5.8.zip", "sha256": "00a37762b4ccf3bf5fea272c9ec4bfe024b442cf886f143d090308946d3754e0", "bytes": 7516314, "kind": "asar-zip", "zipSha256": "0029f8d346bbc6a28609e4a768b1de3b57e51571a86b1906fb334f6a78bb9ad0"}
+    {"version": "1.5.9", "file": "patch-1.5.9.zip", "sha256": "48b7b6caf50023b3bfd11ab50fc38e5087b3c3903968c950991441e32fcb5d9a", "bytes": 7517811, "kind": "asar-zip", "zipSha256": "adb88431160864571ff42e2e6e26a0e38b22fd6d2ce91a830ba4975cc80f7653"}
   ]
 }
