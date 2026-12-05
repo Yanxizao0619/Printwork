@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.3.1",
+  "latest": "1.4.0",
   "channel": "stable",
-  "publishedAt": "2026-12-05T02:45:00.000Z",
-  "notes": "标题器历史新增筛选（平台/款号·成衣ID/时间：今天·近7天·近30天，可重置）；补齐实施方案里「按款号与时间可查」这一项，其余功能不变。",
+  "publishedAt": "2026-12-05T03:40:00.000Z",
+  "notes": "标题器 1.4.0：修上传图片无效、已登录误判、1688搜索词乱码；成衣改大图卡片选择（模特试穿同步）；取数改为监控窗+读到即入库；翻译器改上下结构、默认离线词典、实时且换行严格对应。",
   "packages": [
-    {"version": "1.3.1", "file": "patch-1.3.1.zip", "sha256": "f3e9f3ee46c591658a1bbfdd8a516d50ed2f76b16d59ed2d133492d4451859f8", "bytes": 6207593, "kind": "asar-zip", "zipSha256": "e34fa2ef113d1ff46702d2b9ea38d3a779f435a4932eb0c952d94e678532935d"}
+    {"version": "1.4.0", "file": "patch-1.4.0.zip", "sha256": "5d603f7892302ac619658abfe096d8784a019ef88b522d2c739729052177374f", "bytes": 6222989, "kind": "asar-zip", "zipSha256": "775146b0a0b8fa9d0701e08c0ee3c6807e395e5c743ce955e80501d543d75885"}
   ]
 }
