@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.4.0",
+  "latest": "1.4.1",
   "channel": "stable",
-  "publishedAt": "2026-12-05T03:40:00.000Z",
-  "notes": "标题器 1.4.0：修上传图片无效、已登录误判、1688搜索词乱码；成衣改大图卡片选择（模特试穿同步）；取数改为监控窗+读到即入库；翻译器改上下结构、默认离线词典、实时且换行严格对应。",
+  "publishedAt": "2026-12-05T04:14:00.000Z",
+  "notes": "标题器 1.4.1：生成中加进度状态；修复成衣图空白；结果按平台+类型分别缓存（切回还在）；未收录词可AI补并逐条入词典（只补未收录片段，电商标题风格）；翻译器字号加大、译文改主文字色。",
   "packages": [
-    {"version": "1.4.0", "file": "patch-1.4.0.zip", "sha256": "5d603f7892302ac619658abfe096d8784a019ef88b522d2c739729052177374f", "bytes": 6222989, "kind": "asar-zip", "zipSha256": "775146b0a0b8fa9d0701e08c0ee3c6807e395e5c743ce955e80501d543d75885"}
+    {"version": "1.4.1", "file": "patch-1.4.1.zip", "sha256": "328899d004272e2d1d0b9f31aa60998a3ed50aa6443e1a6b1fa654b22f17f78d", "bytes": 6225363, "kind": "asar-zip", "zipSha256": "639642ad6a111fbd94c9b5e407427d6d4b8f845fe80dc15b4106d1e9ddf9d625"}
   ]
 }
