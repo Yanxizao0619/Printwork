@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.0",
+  "latest": "1.5.1",
   "channel": "stable",
-  "publishedAt": "2026-12-05T06:12:00.000Z",
-  "notes": "1.5.0：翻译器可框选任意字词让AI翻译并存入词典；参考区一键全部清空；资产使用分析点卡片改弹大卡（左图案右使用痕迹，新建使用日志）；排版画布加PS式参考线（标尺拖出/吸附/等分/数值添加）。",
+  "publishedAt": "2026-12-05T06:15:30.000Z",
+  "notes": "1.5.1：参考线也在画布内浅浅显示（淡蓝虚线，38% 透明），拖动时半透明；数值添加/等分/吸附/双击删除不变，导出 PSD 不含参考线。",
   "packages": [
-    {"version": "1.5.0", "file": "patch-1.5.0.zip", "sha256": "1aaa2c372f8333f96e5a6f3765d7647fde35d7af19611f8a4f6d0a4309d36998", "bytes": 6231877, "kind": "asar-zip", "zipSha256": "24156f0293c79945ce08faf58782ad3cbc2c87f116096828b542faeafa88b0b7"}
+    {"version": "1.5.1", "file": "patch-1.5.1.zip", "sha256": "fbe34514bf6f59d9d319f7732c070584f2ea589545a7bb0778be4e3b3f4457d3", "bytes": 6229979, "kind": "asar-zip", "zipSha256": "ff60313cb9e4f6b9d36d22ccc5b7fc4e999063e8f88a4d38d41cc14d10dae927"}
   ]
 }
