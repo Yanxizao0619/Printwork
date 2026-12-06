@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.12",
+  "latest": "1.5.13",
   "channel": "stable",
-  "publishedAt": "2026-12-06T18:09:00.000Z",
-  "notes": "1.5.12：待排印花新增“添加印花”放大库弹窗；自动排版改为默认手动，按钮下可勾选自动触发。",
+  "publishedAt": "2026-12-06T18:25:00.000Z",
+  "notes": "1.5.13：轮廓套排接入 sparrow（jagua-rs）原生引擎，像素级复核 0 重叠；补丁含 sparrow.exe。",
   "packages": [
-    {"version": "1.5.12", "file": "patch-1.5.12.zip", "sha256": "6cf31dc0f25bbc0ec22370812e2ef74976ea5aa0bb58809ba7489104b40d485a", "bytes": 7520602, "kind": "asar-zip", "zipSha256": "21d0e7615cbb912cadce8ed8e24b873b594a22ea57ad03f734ec6870761ac661"}
+    {"version": "1.5.13", "file": "patch-1.5.13.zip", "sha256": "0cc78d86a4df172a4dcc744d9cb3312bd2fc50cfb6b3cc1e03461638380db497", "bytes": 8491931, "kind": "asar-zip", "zipSha256": "f6fd765c03be39ec85380919c2144731cc95a62f6d186b49e832a055977416de"}
   ]
 }
