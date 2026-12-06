@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.14",
+  "latest": "1.5.15",
   "channel": "stable",
-  "publishedAt": "2026-12-06T19:17:00.000Z",
-  "notes": "1.5.14：待排印花可删除；添加窗口背景修好；显示是否真的启用 sparrow；请完整运行补丁脚本（含 sparrow.exe）。",
+  "publishedAt": "2026-12-06T19:49:00.000Z",
+  "notes": "1.5.15：修 sparrow 排版改变印花大小；印花缩略图自动底色覆盖添加/待排/资产/重复/图片搜索；请完整运行补丁脚本。",
   "packages": [
-    {"version": "1.5.14", "file": "patch-1.5.14.zip", "sha256": "189f6b1e99ecb1f2054382f4c5995b3a20a7623941f303e50a23955ee6b320c5", "bytes": 8493413, "kind": "asar-zip", "zipSha256": "6d99b0a0c69bb93773ed27685ca096dfbbb98b60e9daf352bb621be9b25eaca6"}
+    {"version": "1.5.15", "file": "patch-1.5.15.zip", "sha256": "aa0ab5445878feef9999e32828202361f548221fe7bc1bd86a77046a2cfff7e1", "bytes": 8494059, "kind": "asar-zip", "zipSha256": "3b51315653eb5cb34e4a1739b8c6022c13a055de215ba398379c6771ec420d5b"}
   ]
 }
