@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.18",
+  "latest": "1.5.19",
   "channel": "stable",
-  "publishedAt": "2026-12-07T02:43:40.000Z",
-  "notes": "1.5.18：修正 sparrow 竖列排版，改为固定画布宽度/从上往下压缩；整版顶到边距；像素零重叠。",
+  "publishedAt": "2026-12-07T02:53:00.000Z",
+  "notes": "1.5.19：回退错误转置，恢复正常条带；体检新增容量提示（总面积超过画布会提示放不下）。",
   "packages": [
-    {"version": "1.5.18", "file": "patch-1.5.18.zip", "sha256": "002d70de2bb59cfbe2327d022e7cc7a9ccf41e15707236ddb0ec59582798c6af", "bytes": 8498614, "kind": "asar-zip", "zipSha256": "470cadf8bb435975573086a3f94742da73cb895f44688ab6f20d1ef26f77d52c"}
+    {"version": "1.5.19", "file": "patch-1.5.19.zip", "sha256": "032173073c7393369a34358a72eee135d3972f4ce342c7a4d121ff7f8c476bee", "bytes": 8498743, "kind": "asar-zip", "zipSha256": "72ccde239204fa67da3960f6365c49b7dcc5490037ec022104f4ce9d206f44a2"}
   ]
 }
