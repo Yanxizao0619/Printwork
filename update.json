@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.22",
+  "latest": "1.5.23",
   "channel": "stable",
-  "publishedAt": "2026-12-07T06:00:40.000Z",
-  "notes": "1.5.22：店小秘网页只读抓取，商品图与印花库指纹比对，勾选后加入待排；无需API。",
+  "publishedAt": "2026-12-07T07:32:00.000Z",
+  "notes": "1.5.23：新增独立 ERP 模块（订单/费用/对账/汇率/成本/映射/库存联动），支持速卖通文件导入与网页只读抓取。",
   "packages": [
-    {"version": "1.5.22", "file": "patch-1.5.22.zip", "sha256": "f10aacf5894fce90a958407fcf1f34ef8a342b1fa864770b7fb5ebbbb5a37ed9", "bytes": 11113476, "kind": "asar-zip", "zipSha256": "6e37f0ced141c058dc08ae7622ea96db5d9f507d51a076636b11263fadf68f9a"}
+    {"version": "1.5.23", "file": "patch-1.5.23.zip", "sha256": "9d9b847b02b70e8e91161bfb0037c5ba4510302e481705952577011ca15faad6", "bytes": 15615500, "kind": "asar-zip", "zipSha256": "64f20884856178fe0d4c1df8403cb206f55f4e29ee01587f07fbc28862ec6bcd"}
   ]
 }
