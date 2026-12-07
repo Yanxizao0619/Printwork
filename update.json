@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.26",
+  "latest": "1.5.27",
   "channel": "stable",
-  "publishedAt": "2026-12-07T08:33:00.000Z",
-  "notes": "1.5.26：ERP阶段5——新增财务页、订单级利润、应收应付与费用分摊。",
+  "publishedAt": "2026-12-07T08:39:00.000Z",
+  "notes": "1.5.27：ERP阶段2——新增商品中心，标准SKU库、平台SKU别名、组合品。",
   "packages": [
-    {"version": "1.5.26", "file": "patch-1.5.26.zip", "sha256": "b538313f2634bc2850af37dfbee50fe05404770a00067e10cb9a68e96bfd9818", "bytes": 15630547, "kind": "asar-zip", "zipSha256": "28d7b5206f5d08ac8dc016eb1209469ad24f8d7955903dc14522cd2be7d4fe9d"}
+    {"version": "1.5.27", "file": "patch-1.5.27.zip", "sha256": "1fb9a2ac12a1e50d1ae838fc879191a0830b44531b5b33cad34fa11ad08a2c57", "bytes": 15633001, "kind": "asar-zip", "zipSha256": "a6f7cb9997ee43a81d86ee741c9c535df12bd31d5c0fd7c771655e35512710d3"}
   ]
 }
