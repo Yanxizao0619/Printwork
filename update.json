@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.34",
+  "latest": "1.5.35",
   "channel": "stable",
-  "publishedAt": "2026-12-07T10:58:00.000Z",
-  "notes": "1.5.34：支持ZIP月账单自动解包导入，已开窗口可监听导出，下载目录可设置。",
+  "publishedAt": "2026-12-07T12:26:00.000Z",
+  "notes": "1.5.35：ERP首次配置全自动监听；删除手动监听按钮与教学流程。",
   "packages": [
-    {"version": "1.5.34", "file": "patch-1.5.34.zip", "sha256": "65b48634f6c2c1733a6ce6c7fbe1946bd78f2b93e46d144d7a2a36b0f72696ab", "bytes": 15656400, "kind": "asar-zip", "zipSha256": "ddf8213bd1bb0f15ee259eb0c0138741d36dd0a45e5f40a70aaca5f15e0fe90f"}
+    {"version": "1.5.35", "file": "patch-1.5.35.zip", "sha256": "e5c159d65c8020f45924098872481869b55ab10a12a9257239df53db76af32d1", "bytes": 15655455, "kind": "asar-zip", "zipSha256": "4e3b3333107eb972cd6256fee22597f1e1f1c668befc9b3db9434bf73f9c4476"}
   ]
 }
