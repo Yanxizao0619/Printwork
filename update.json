@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.19",
+  "latest": "1.5.20",
   "channel": "stable",
-  "publishedAt": "2026-12-07T02:53:00.000Z",
-  "notes": "1.5.19：回退错误转置，恢复正常条带；体检新增容量提示（总面积超过画布会提示放不下）。",
+  "publishedAt": "2026-12-07T03:07:00.000Z",
+  "notes": "1.5.20：新增行排兜底，按真实内容框从左到右铺满画布宽度再换行；20–25cm 压力测试 0 重叠。",
   "packages": [
-    {"version": "1.5.19", "file": "patch-1.5.19.zip", "sha256": "032173073c7393369a34358a72eee135d3972f4ce342c7a4d121ff7f8c476bee", "bytes": 8498743, "kind": "asar-zip", "zipSha256": "72ccde239204fa67da3960f6365c49b7dcc5490037ec022104f4ce9d206f44a2"}
+    {"version": "1.5.20", "file": "patch-1.5.20.zip", "sha256": "bce5cb9ff2518937236008bad7ce2574400ed5ce05fde9abaae2e48b365c724a", "bytes": 8499288, "kind": "asar-zip", "zipSha256": "8e3e1137528fd2e2a689ee009cd180218c29101a2755888823c121bff85f9be3"}
   ]
 }
