@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.25",
+  "latest": "1.5.26",
   "channel": "stable",
-  "publishedAt": "2026-12-07T08:21:00.000Z",
-  "notes": "1.5.25：ERP阶段1——批量打标/操作日志、拆单合单、异常任务中心、批量导出工单，修复对账关联唯一键冲突。",
+  "publishedAt": "2026-12-07T08:33:00.000Z",
+  "notes": "1.5.26：ERP阶段5——新增财务页、订单级利润、应收应付与费用分摊。",
   "packages": [
-    {"version": "1.5.25", "file": "patch-1.5.25.zip", "sha256": "735cc3c598ed8c8e218970edba9986eb98d26bce5448a869cb3b2462c9004261", "bytes": 15628316, "kind": "asar-zip", "zipSha256": "3ac1b9518e3428554ab758f4d421996e45bdf0286ae4dccc01812092332d768d"}
+    {"version": "1.5.26", "file": "patch-1.5.26.zip", "sha256": "b538313f2634bc2850af37dfbee50fe05404770a00067e10cb9a68e96bfd9818", "bytes": 15630547, "kind": "asar-zip", "zipSha256": "28d7b5206f5d08ac8dc016eb1209469ad24f8d7955903dc14522cd2be7d4fe9d"}
   ]
 }
