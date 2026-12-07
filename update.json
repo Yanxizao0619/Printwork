@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.27",
+  "latest": "1.5.28",
   "channel": "stable",
-  "publishedAt": "2026-12-07T08:39:00.000Z",
-  "notes": "1.5.27：ERP阶段2——新增商品中心，标准SKU库、平台SKU别名、组合品。",
+  "publishedAt": "2026-12-07T08:58:00.000Z",
+  "notes": "1.5.28：ERP阶段3——逻辑分仓、安全库存与采购建议、供应商与采购单闭环。",
   "packages": [
-    {"version": "1.5.27", "file": "patch-1.5.27.zip", "sha256": "1fb9a2ac12a1e50d1ae838fc879191a0830b44531b5b33cad34fa11ad08a2c57", "bytes": 15633001, "kind": "asar-zip", "zipSha256": "a6f7cb9997ee43a81d86ee741c9c535df12bd31d5c0fd7c771655e35512710d3"}
+    {"version": "1.5.28", "file": "patch-1.5.28.zip", "sha256": "17c5333bba146c851f5c36b35802827e0a66a38ffb3d26a2bd82d6ec9cc1874c", "bytes": 15638227, "kind": "asar-zip", "zipSha256": "5b35fceff81da82e1324fb51203e1bfc30c75ed8c05e84e4fd198afc7ecd7567"}
   ]
 }
