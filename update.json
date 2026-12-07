@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.15",
+  "latest": "1.5.16",
   "channel": "stable",
-  "publishedAt": "2026-12-06T19:49:00.000Z",
-  "notes": "1.5.15：修 sparrow 排版改变印花大小；印花缩略图自动底色覆盖添加/待排/资产/重复/图片搜索；请完整运行补丁脚本。",
+  "publishedAt": "2026-12-07T02:13:00.000Z",
+  "notes": "1.5.16：修 sparrow 轮廓重复点退出；按真实 alpha 对齐并做去重叠兜底，18 张真实图像素重叠 0、尺寸不变。",
   "packages": [
-    {"version": "1.5.15", "file": "patch-1.5.15.zip", "sha256": "aa0ab5445878feef9999e32828202361f548221fe7bc1bd86a77046a2cfff7e1", "bytes": 8494059, "kind": "asar-zip", "zipSha256": "3b51315653eb5cb34e4a1739b8c6022c13a055de215ba398379c6771ec420d5b"}
+    {"version": "1.5.16", "file": "patch-1.5.16.zip", "sha256": "9bc0c3e19f42f1d86682aa4d0f7772b2f3a69935a94bb025bb4f12eb06bb55c1", "bytes": 8494761, "kind": "asar-zip", "zipSha256": "947a93c39efc49e3617fdc32750fa537885e17d91dcdfee7eba7d18f0dcb939f"}
   ]
 }
