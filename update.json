@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.29",
+  "latest": "1.5.30",
   "channel": "stable",
-  "publishedAt": "2026-12-07T09:05:00.000Z",
-  "notes": "1.5.29：ERP阶段4——物流渠道、运单运费、17TRACK查询与本地面单模板。",
+  "publishedAt": "2026-12-07T09:12:00.000Z",
+  "notes": "1.5.30：ERP阶段6——BI看板、预警规则、操作日志与只读查询。",
   "packages": [
-    {"version": "1.5.29", "file": "patch-1.5.29.zip", "sha256": "280c0e841695b34d83c083cecd65d6d3e279e95696954e5593b53f6874411453", "bytes": 15641250, "kind": "asar-zip", "zipSha256": "0becfc1c79c0da4a7c09ba8eb8835898ce7fb00bedffb2432fe282c0f5b4cb53"}
+    {"version": "1.5.30", "file": "patch-1.5.30.zip", "sha256": "6bb96249c203954bc1906fffaed34d09c9b2e8c43b275aee590fd43d3348123b", "bytes": 15645241, "kind": "asar-zip", "zipSha256": "fd34dc545d965a02307712d1c47e70a8933cae46c7c2133f40cc588bdbc25f67"}
   ]
 }
