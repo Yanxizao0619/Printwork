@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.32",
+  "latest": "1.5.33",
   "channel": "stable",
-  "publishedAt": "2026-12-07T10:04:00.000Z",
-  "notes": "1.5.32：修复支付宝后台白屏；修复重复扣钱/重复计算；按官方口径区分收入、费用和退款。",
+  "publishedAt": "2026-12-07T10:22:00.000Z",
+  "notes": "1.5.33：国际支付宝改从速卖通卖家后台进入，新增分步引导浮窗。",
   "packages": [
-    {"version": "1.5.32", "file": "patch-1.5.32.zip", "sha256": "9bf70b401ddf43e1df288c58347614e6abc3ccdec615c9cd18530adb7408c064", "bytes": 15654934, "kind": "asar-zip", "zipSha256": "6b3fc98c5de99ff6ddf3928949e4eb80e947b9a61c745ea954bae3e831b74047"}
+    {"version": "1.5.33", "file": "patch-1.5.33.zip", "sha256": "c9a92b9a91a5a2f11de287bcfa8cb932a4eb94dde60c750a4130a4f59ccfddac", "bytes": 15655496, "kind": "asar-zip", "zipSha256": "c4cf6582235483fad7ff9b872aa981de738e22b31d7704f39b1bd50c1564ef9b"}
   ]
 }
