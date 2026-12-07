@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.20",
+  "latest": "1.5.21",
   "channel": "stable",
-  "publishedAt": "2026-12-07T03:07:00.000Z",
-  "notes": "1.5.20：新增行排兜底，按真实内容框从左到右铺满画布宽度再换行；20–25cm 压力测试 0 重叠。",
+  "publishedAt": "2026-12-07T04:51:00.000Z",
+  "notes": "1.5.21：新增工单导出（Excel/PDF）；排版左栏分区；Playwright回归；店小秘ERP连接骨架；发布流程技能化。",
   "packages": [
-    {"version": "1.5.20", "file": "patch-1.5.20.zip", "sha256": "bce5cb9ff2518937236008bad7ce2574400ed5ce05fde9abaae2e48b365c724a", "bytes": 8499288, "kind": "asar-zip", "zipSha256": "8e3e1137528fd2e2a689ee009cd180218c29101a2755888823c121bff85f9be3"}
+    {"version": "1.5.21", "file": "patch-1.5.21.zip", "sha256": "fe7fa715fbfe1e038307b24d0bb90bd19111175fbed0e2be2435c124b446fbae", "bytes": 11109968, "kind": "asar-zip", "zipSha256": "fddf1fa8a856b430cfd2a6c8d823e71655d6dd1941b0b12d5aba8b34ab1d7908"}
   ]
 }
