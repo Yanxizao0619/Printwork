@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.21",
+  "latest": "1.5.22",
   "channel": "stable",
-  "publishedAt": "2026-12-07T04:51:00.000Z",
-  "notes": "1.5.21：新增工单导出（Excel/PDF）；排版左栏分区；Playwright回归；店小秘ERP连接骨架；发布流程技能化。",
+  "publishedAt": "2026-12-07T06:00:40.000Z",
+  "notes": "1.5.22：店小秘网页只读抓取，商品图与印花库指纹比对，勾选后加入待排；无需API。",
   "packages": [
-    {"version": "1.5.21", "file": "patch-1.5.21.zip", "sha256": "fe7fa715fbfe1e038307b24d0bb90bd19111175fbed0e2be2435c124b446fbae", "bytes": 11109968, "kind": "asar-zip", "zipSha256": "fddf1fa8a856b430cfd2a6c8d823e71655d6dd1941b0b12d5aba8b34ab1d7908"}
+    {"version": "1.5.22", "file": "patch-1.5.22.zip", "sha256": "f10aacf5894fce90a958407fcf1f34ef8a342b1fa864770b7fb5ebbbb5a37ed9", "bytes": 11113476, "kind": "asar-zip", "zipSha256": "6e37f0ced141c058dc08ae7622ea96db5d9f507d51a076636b11263fadf68f9a"}
   ]
 }
