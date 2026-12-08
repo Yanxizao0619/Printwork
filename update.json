@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.41",
+  "latest": "1.5.42",
   "channel": "stable",
-  "publishedAt": "2026-12-08T03:39:13.355Z",
-  "notes": "1.5.41：新增 AI 消耗看板（算力余额、本Key已用/限额、近1/7/30天消耗、按模型次数与成功率、模型单价、最近调用明细），数据来自聚合站技能接口。",
+  "publishedAt": "2026-12-08T04:23:48.736Z",
+  "notes": "1.5.42：新增统一导出目录——选一个根目录，按文件夹放文件，每次「扫描并刷新」自动识别所有子文件夹（订单导出/资金明细/账户动账），订单有则更新、流水按交易号去重、文件未变跳过、同内容跨路径去重、识别不出来不猜不删；导入后各页签自动刷新。",
   "packages": [
     {
-      "version": "1.5.41",
-      "file": "patch-1.5.41.zip",
-      "sha256": "1e1bc25102b5ab734c225946ac46c5d7ace1b604862621e71b63c3baf19e5e17",
-      "bytes": 15670913,
+      "version": "1.5.42",
+      "file": "patch-1.5.42.zip",
+      "sha256": "916df6c9729858ebc2b5ec23b7639cd5a80bad9adf5a724eb63df756ff445506",
+      "bytes": 15676286,
       "kind": "asar-zip",
-      "zipSha256": "28060a8331b84e9689df2da1c3e6a2750f0cd3266827adfae531ebce906ecaff"
+      "zipSha256": "c2e71bbc6e918bdeb90ac78d1a19108cd33b28eb0e09ba367696722baeaa94a7"
     }
   ]
 }
