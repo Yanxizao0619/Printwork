@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.44",
+  "latest": "1.5.45",
   "channel": "stable",
-  "publishedAt": "2026-12-08T06:36:53.837Z",
-  "notes": "1.5.44：排版默认改为轮廓嵌套（解决「总是横平竖直」）；标题器与云端视频用真实 Key 跑通全流程自检；修复自检环境读不到加密 Key 的问题。",
+  "publishedAt": "2026-12-08T07:51:24.467Z",
+  "notes": "1.5.45：修复慢网下载超时（按包大小自适应+进度显示，实测118KB/s下下载成功）；修复 AI 本地记账动态 require 导致一条都写不进去的 bug；补打标/翻译/缺词补全埋点；新增按用途分组统计。",
   "packages": [
     {
-      "version": "1.5.44",
-      "file": "patch-1.5.44.zip",
-      "sha256": "ec896f27247bebb39fa607e219ccb738fa836179b7b4a7f36b5588bb0853265a",
-      "bytes": 15679425,
+      "version": "1.5.45",
+      "file": "patch-1.5.45.zip",
+      "sha256": "1590a3e2ce89277c5268bd9dbb39e6db4fbf7beaa384fcacec813a97a6000b79",
+      "bytes": 15679488,
       "kind": "asar-zip",
-      "zipSha256": "3311c949c5798b5c135f29a90bf4a4b9ee94a04278dc95f8ed1c42348eaaed62"
+      "zipSha256": "8bc50eb2d1bf609ab8979b234e01b9af3208ea886c85f928c51267821dfb2d40"
     }
   ]
 }
