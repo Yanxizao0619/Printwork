@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.38",
+  "latest": "1.5.39",
   "channel": "stable",
-  "publishedAt": "2026-12-08T02:01:47.540Z",
-  "notes": "1.5.38：新增自动备份（启动+每24小时，保留最近7份，轮转只删软件自己的备份）；API Key 改用系统密钥保险箱加密存储，老配置自动迁移。",
+  "publishedAt": "2026-12-08T02:14:38.549Z",
+  "notes": "1.5.39：修复一键刷新后总览/BI/订单/费用/财务/对账数字不自动更新；修复 BI 页净利与总览页口径不一致（BI 曾重复扣放款/货款与退款）；BI 新增退款指标。",
   "packages": [
     {
-      "version": "1.5.38",
-      "file": "patch-1.5.38.zip",
-      "sha256": "e9c6b11e4b7f55f614a8e3dd1a0046ba5df83cadbb147ff57657a43a19d36a4f",
-      "bytes": 15658131,
+      "version": "1.5.39",
+      "file": "patch-1.5.39.zip",
+      "sha256": "2a8c3aadc1660bf9a95937d1378b90acbd1092f8d425f33e20178e4bd1f6ce24",
+      "bytes": 15658620,
       "kind": "asar-zip",
-      "zipSha256": "e277af0b0f75e40f57ba7fcd964585b89dfb42c3535189148abf6516d9c68d54"
+      "zipSha256": "53a589b9d18ad39987bfc03f941b4d10f925b08673b56ff432ccee4014b8c269"
     }
   ]
 }
