@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.39",
+  "latest": "1.5.40",
   "channel": "stable",
-  "publishedAt": "2026-12-08T02:14:38.549Z",
-  "notes": "1.5.39：修复一键刷新后总览/BI/订单/费用/财务/对账数字不自动更新；修复 BI 页净利与总览页口径不一致（BI 曾重复扣放款/货款与退款）；BI 新增退款指标。",
+  "publishedAt": "2026-12-08T03:13:13.833Z",
+  "notes": "1.5.40：利润改按真实动账口径（放款收入为真实收入，GMV 只作规模并按状态分组）；提现/汇兑/代收代付税费/处罚正确分离；新增统计期间筛选；修复美式日期导致期间筛选失效；补齐订单金额列与商品ID；新增商品成本（长期生效、按SKU或链接匹配）与商品销量。",
   "packages": [
     {
-      "version": "1.5.39",
-      "file": "patch-1.5.39.zip",
-      "sha256": "2a8c3aadc1660bf9a95937d1378b90acbd1092f8d425f33e20178e4bd1f6ce24",
-      "bytes": 15658620,
+      "version": "1.5.40",
+      "file": "patch-1.5.40.zip",
+      "sha256": "3f6a751ccfeb853fe302c5425838fb837dea11b0487692b1e0b892aadfe21dab",
+      "bytes": 15667280,
       "kind": "asar-zip",
-      "zipSha256": "53a589b9d18ad39987bfc03f941b4d10f925b08673b56ff432ccee4014b8c269"
+      "zipSha256": "9f9d11a2d76aaa48b16eed4d8ec896fdf53be88a520d6584ef1a5d02c8a0cd84"
     }
   ]
 }
