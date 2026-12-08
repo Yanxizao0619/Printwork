@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.43",
+  "latest": "1.5.44",
   "channel": "stable",
-  "publishedAt": "2026-12-08T05:47:17.090Z",
-  "notes": "1.5.43：一键刷新全部改为优先扫描本地统一导出目录（扫到即入库重算，扫不到才回退平台下载）；AI 消耗看板新增「本机累计」（调用次数/成功失败/平均耗时/按模型，长期保留不受云端30天限制）。",
+  "publishedAt": "2026-12-08T06:36:53.837Z",
+  "notes": "1.5.44：排版默认改为轮廓嵌套（解决「总是横平竖直」）；标题器与云端视频用真实 Key 跑通全流程自检；修复自检环境读不到加密 Key 的问题。",
   "packages": [
     {
-      "version": "1.5.43",
-      "file": "patch-1.5.43.zip",
-      "sha256": "e56a1f50767c8fe342a0503f8c0c5911dd3421e2fee49d13f410907eb9778df1",
-      "bytes": 15678738,
+      "version": "1.5.44",
+      "file": "patch-1.5.44.zip",
+      "sha256": "ec896f27247bebb39fa607e219ccb738fa836179b7b4a7f36b5588bb0853265a",
+      "bytes": 15679425,
       "kind": "asar-zip",
-      "zipSha256": "e398c3137ed2d8ae402c6ed8a87194bfb5c9bf7d99e68ddbcf510dcda124dbcf"
+      "zipSha256": "3311c949c5798b5c135f29a90bf4a4b9ee94a04278dc95f8ed1c42348eaaed62"
     }
   ]
 }
