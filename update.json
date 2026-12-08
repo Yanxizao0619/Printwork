@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.36",
+  "latest": "1.5.37",
   "channel": "stable",
-  "publishedAt": "2026-12-08T01:22:00.000Z",
-  "notes": "1.5.36：修复支付宝财务动账无法配置；直接打开国际支付宝后台；新增手动粘贴下载链接兜底。",
+  "publishedAt": "2026-12-08T02:22:00.000Z",
+  "notes": "1.5.37：支付宝财务动账改为直接打开账单页（b-transaction-bill）；修复 intl.alipay.com 登录链接被误清；老库入口自动迁移。",
   "packages": [
-    {"version": "1.5.36", "file": "patch-1.5.36.zip", "sha256": "65671d8943c1b12d10cbec9484e4e4717baeebe71c907501c9678e4e82408bb4", "bytes": 15657092, "kind": "asar-zip", "zipSha256": "dffcc00247510f5a2d4309b0b84265b5e481d5bf77d5871c34924843d38c22ae"}
+    {"version": "1.5.37", "file": "patch-1.5.37.zip", "sha256": "558ce04485e5e40c025f7b02ff1a3be20d09669d27f09e8d42d4bd364887003a", "bytes": 15657368, "kind": "asar-zip", "zipSha256": "b5a91d5fa567b238e16d8b192e2f1e190bc45570a7876812d986516b7d4d6838"}
   ]
 }
