@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.49",
+  "latest": "1.5.50",
   "channel": "stable",
-  "publishedAt": "2026-12-09T08:47:47.164Z",
-  "notes": "1.5.49：模特名片修复与专业档案改版。修复弹窗没居中、识别后不自动刷新（解包层数错误）、老缓存不升级；改成Bento专业档案布局（照片+气质标签、中英文名、7项硬指标、面容/造型/穿搭/场景分组明细、个人介绍），按行业模卡口径新增年龄/身高/三围/鞋码/瞳色/常驻地，照片判断不了的标待确认不编造。",
+  "publishedAt": "2026-12-09T09:41:06.901Z",
+  "notes": "1.5.50：修复AI识别偶尔返回思考文字导致生成失败（prompt拆system/user+强制json_object+失败自动重试）；模特档案照片改方案4布局（同图虚化18px压暗0.78铺底+3:4独立卡片人像+人脸保护18%+气质标签）。",
   "packages": [
     {
-      "version": "1.5.49",
-      "file": "patch-1.5.49.zip",
-      "sha256": "95ebd9241e9ff69a6c61bcedca108b3a3bdcfcfbdc82694bb15f04df8a45e974",
-      "bytes": 15698410,
+      "version": "1.5.50",
+      "file": "patch-1.5.50.zip",
+      "sha256": "887cdfe6f952e72b23c0da3d885c4fca11b698a3b5bf70a95275060fc7e6469b",
+      "bytes": 15698574,
       "kind": "asar-zip",
-      "zipSha256": "f2da7519c18285e0c936db274e5c5c328d66b2152c598b3535df2fb43bd5d149"
+      "zipSha256": "b164d9c8935207a152bbc0c53517d7b945c76edfe5dda98a9bac98cf6cf02557"
     }
   ]
 }
