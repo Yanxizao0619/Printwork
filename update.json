@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.56",
+  "latest": "1.5.57",
   "channel": "stable",
-  "publishedAt": "2026-12-10T10:25:07.619Z",
-  "notes": "1.5.56：修复 ERP 旧库升级崩溃。升级用户打开订单/库存/账户/设置板块不再报「Cannot read properties of undefined (reading covered)」；后端异常改为明确错误提示；旧库先补全新 schema 空列、金额显示 0，点「清空 ERP 数据」重导后恢复。erp-rebuild 01-08/旧erp单测共56项/tsc/build全绿，真实旧库副本实测不崩。",
+  "publishedAt": "2026-12-10T11:42:36.821Z",
+  "notes": "1.5.57：修复 ERP 设置页一点开就报「files.filter is not a function」。根因是设置页三个列表（导入记录/款号/SKU映射）返回 {ok,data} 信封未解包就被当数组用；现已统一解包并做数组兜底。erp-rebuild 01-09/全部 57 项单测/tsc/build 全绿。若尚未清空旧库，仍建议点一次「清空 ERP 数据」（先自动备份）再重新导入以恢复历史金额。",
   "packages": [
     {
-      "version": "1.5.56",
-      "file": "patch-1.5.56.zip",
-      "sha256": "f7705ec551b6056b4a771d7d156ca403ec619213e09ac5f622d1820839f9ad56",
-      "bytes": 20853961,
+      "version": "1.5.57",
+      "file": "patch-1.5.57.zip",
+      "sha256": "54deef9a15fc7ccec6c4b1abbfc23786098d86928561061bc693320e0c3a70ae",
+      "bytes": 21388005,
       "kind": "asar-zip",
-      "zipSha256": "7cadce0a7c7d20ea7c9166793acdfbd8bc45bf0884976082f8efd2089dc477df"
+      "zipSha256": "93c850ffc042f840bb337537b7d04285afaf75a2c85fc01561d1dad98e980cfc"
     }
   ]
 }
