@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.53",
+  "latest": "1.5.54",
   "channel": "stable",
-  "publishedAt": "2026-12-10T06:21:18.505Z",
-  "notes": "1.5.53：ERP 重构（速卖通订单/库存/账户金额三板块）——真实样本解析校准、四日期口径与一单多SKU、利润瀑布双金额与DDP税按承担方路由、款号映射与库存价值及3天备货、两批分开对账（1分容差+跨批次标记）。48单测/tsc/build全绿。",
+  "publishedAt": "2026-12-10T07:14:50.000Z",
+  "notes": "1.5.54：回滚稳定版。把 ERP 模块回退到 1.5.52 的稳定界面，修复 1.5.53 切换板块报错的问题。ERP 正在推倒重做，期间请先用这个稳定版；原有数据文件不受影响。",
   "packages": [
     {
-      "version": "1.5.53",
-      "file": "patch-1.5.53.zip",
-      "sha256": "1a9737f6a616fe28a408770be6a9066b7086269bbe4fcac8328237aafdcda627",
-      "bytes": 19694999,
+      "version": "1.5.54",
+      "file": "patch-1.5.54.zip",
+      "sha256": "be79e938a0a18e8ec5cdd1171363a815d162ab952e6f1ac381b70149c2aff8c5",
+      "bytes": 19694617,
       "kind": "asar-zip",
-      "zipSha256": "270566628e53f36a2c1ca504214782730402575fa426cfc14900d80d2cd89efc"
+      "zipSha256": "c7b1ffe442ce6e42b8443bec3580abebb926534b2d134bda05f65cb8d42ac723"
     }
   ]
 }
