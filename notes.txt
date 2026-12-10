@@ -1,1 +1,1 @@
-1.5.56：修复 ERP 旧库升级崩溃。升级用户打开订单/库存/账户/设置板块不再报「Cannot read properties of undefined (reading covered)」；后端异常改为明确错误提示；旧库先补全新 schema 空列、金额显示 0，点「清空 ERP 数据」重导后恢复。erp-rebuild 01-08/旧erp单测共56项/tsc/build全绿，真实旧库副本实测不崩。
+1.5.57：修复 ERP 设置页一点开就报「files.filter is not a function」。根因是设置页三个列表（导入记录/款号/SKU映射）返回 {ok,data} 信封未解包就被当数组用；现已统一解包并做数组兜底。erp-rebuild 01-09/全部 57 项单测/tsc/build 全绿。若尚未清空旧库，仍建议点一次「清空 ERP 数据」（先自动备份）再重新导入以恢复历史金额。
