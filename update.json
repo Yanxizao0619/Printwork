@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.54",
+  "latest": "1.5.55",
   "channel": "stable",
-  "publishedAt": "2026-12-10T07:14:50.000Z",
-  "notes": "1.5.54：回滚稳定版。把 ERP 模块回退到 1.5.52 的稳定界面，修复 1.5.53 切换板块报错的问题。ERP 正在推倒重做，期间请先用这个稳定版；原有数据文件不受影响。",
+  "publishedAt": "2026-12-10T08:15:41.086Z",
+  "notes": "1.5.55：ERP 推倒重做。四个入口（订单/库存/账户金额/设置）取代旧11页签，旧ERP数据全清；四表分文件夹导入+款号建档+SKU映射+成本录入；订单四日期口径+利润瀑布缺数标注、库存备货×3未映射不补零、账户6KPI+双账归因无汇率标未同步。erp-rebuild 01-07/旧erp单测/tsc/build全绿。",
   "packages": [
     {
-      "version": "1.5.54",
-      "file": "patch-1.5.54.zip",
-      "sha256": "be79e938a0a18e8ec5cdd1171363a815d162ab952e6f1ac381b70149c2aff8c5",
-      "bytes": 19694617,
+      "version": "1.5.55",
+      "file": "patch-1.5.55.zip",
+      "sha256": "4a84e13c5492a01cc24aa579e47e30f1095e3f353d6f83ade903c559ab904dde",
+      "bytes": 20318933,
       "kind": "asar-zip",
-      "zipSha256": "c7b1ffe442ce6e42b8443bec3580abebb926534b2d134bda05f65cb8d42ac723"
+      "zipSha256": "7d6055ae87995ca2623a0082870e0aeb222104601d210498bc4009ea484b7843"
     }
   ]
 }
