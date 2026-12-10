@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.55",
+  "latest": "1.5.56",
   "channel": "stable",
-  "publishedAt": "2026-12-10T08:15:41.086Z",
-  "notes": "1.5.55：ERP 推倒重做。四个入口（订单/库存/账户金额/设置）取代旧11页签，旧ERP数据全清；四表分文件夹导入+款号建档+SKU映射+成本录入；订单四日期口径+利润瀑布缺数标注、库存备货×3未映射不补零、账户6KPI+双账归因无汇率标未同步。erp-rebuild 01-07/旧erp单测/tsc/build全绿。",
+  "publishedAt": "2026-12-10T10:25:07.619Z",
+  "notes": "1.5.56：修复 ERP 旧库升级崩溃。升级用户打开订单/库存/账户/设置板块不再报「Cannot read properties of undefined (reading covered)」；后端异常改为明确错误提示；旧库先补全新 schema 空列、金额显示 0，点「清空 ERP 数据」重导后恢复。erp-rebuild 01-08/旧erp单测共56项/tsc/build全绿，真实旧库副本实测不崩。",
   "packages": [
     {
-      "version": "1.5.55",
-      "file": "patch-1.5.55.zip",
-      "sha256": "4a84e13c5492a01cc24aa579e47e30f1095e3f353d6f83ade903c559ab904dde",
-      "bytes": 20318933,
+      "version": "1.5.56",
+      "file": "patch-1.5.56.zip",
+      "sha256": "f7705ec551b6056b4a771d7d156ca403ec619213e09ac5f622d1820839f9ad56",
+      "bytes": 20853961,
       "kind": "asar-zip",
-      "zipSha256": "7d6055ae87995ca2623a0082870e0aeb222104601d210498bc4009ea484b7843"
+      "zipSha256": "7cadce0a7c7d20ea7c9166793acdfbd8bc45bf0884976082f8efd2089dc477df"
     }
   ]
 }
