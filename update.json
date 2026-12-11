@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.60",
+  "latest": "1.5.61",
   "channel": "stable",
-  "publishedAt": "2026-12-11T01:41:30.000Z",
-  "notes": "1.5.60：修复「扫描四个文件夹 / 选择文件导入」必然报 Cannot find module '../parse' 的问题。根因是打包后主进程为单文件 out/main/index.js，旧代码在函数内用相对路径 require('../parse'|'../reconcile'|'../stock')，运行时按文件路径解析必然失败（开发模式不复现，只有装好的包里炸）。三处全部改为顶部静态 import；顺带修掉「坏文件/改错后缀被当成表头未识别」的静默问题，现在明确报真因并在设置页卡片下逐文件列出（最多 5 条）。新增构建产物检查拦截相对 require 回归。61 项单测全绿、tsc 0 错误、build 成功、asar 内 out/main/index.js 已确认仅剩 ./chunks 合法引用。",
+  "publishedAt": "2026-12-11T08:46:55.102Z",
+  "notes": "1.5.61：ERP 模块整体重做——旧 11 页签与旧数据口径全部推倒，改为「订单/库存/账户金额+设置」四入口。三板块金额统一以资金明细为锚（成交/净到手/平台扣费对齐，缺汇率/缺数据不补零）；库存改为按链接/SKU 统计，SKUs 映射与三项成本移到库存板块逐链接设置；修复板块切换刷屏的 ipc-contract-violation。66 项单测全绿、tsc 0 错误，真实 4114 单端到端导入与去重通过，三板块成交/净收入已对平。",
   "packages": [
     {
-      "version": "1.5.60",
-      "file": "patch-1.5.60.zip",
-      "sha256": "f267882007f5a39f7f9fc313cbe14f6c4beda639cb880f6930a1bd75a914de2a",
-      "bytes": 22989436,
+      "version": "1.5.61",
+      "file": "patch-1.5.61.zip",
+      "sha256": "a6101e9dcd56de4432554c9bb69ecf4f8f6f127838f877546e654789ff7cdd31",
+      "bytes": 26473797,
       "kind": "asar-zip",
-      "zipSha256": "3d41c835e61dcc512384dc34b6db02f014ebaf704ff93f5220c87f3dbc46b667"
+      "zipSha256": "bfd707e90430169596f468be016234752c8925b06fd3ed77047dbcf7c5acb61c"
     }
   ]
 }
