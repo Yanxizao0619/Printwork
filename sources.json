@@ -1,0 +1,15 @@
+{
+  "_comment": "在线更新下载代理源。改这个文件即可调整顺序/增删，不用发版。base 必须是 https 且指向 Yanxizao0619/Printwork/raw/main（客户端会校验，防令牌套取）。顺序按 2026-12-12 实测速度：gitproxy 40s > gh-proxy 119s。内容真伪由双 SHA256 校验兜底。",
+  "proxies": [
+    {
+      "name": "gitproxy",
+      "base": "https://api.gitproxy.dev/github.com/Yanxizao0619/Printwork/raw/main",
+      "enabled": true
+    },
+    {
+      "name": "gh-proxy",
+      "base": "https://gh-proxy.com/https://github.com/Yanxizao0619/Printwork/raw/main",
+      "enabled": true
+    }
+  ]
+}
