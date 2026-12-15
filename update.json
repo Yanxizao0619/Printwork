@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.70",
+  "latest": "1.5.71",
   "channel": "stable",
-  "publishedAt": "2026-12-15T07:52:25.406Z",
-  "notes": "1.5.70：定价器推广开关缩小（28×16，圆点12），与文字比例协调；其余同 1.5.69（定价器方案B、五平台费率、1688双口径、成衣库AI属性比价、官方费率同步）。速卖通定价器仅交付三模式原型网页待选定。",
+  "publishedAt": "2026-12-15T08:26:17.844Z",
+  "notes": "1.5.71：修复定价器「是否做推广」蓝色开关条被标签固定宽度撑长的问题（开关 32×18、圆点14，比例正常）；其余同 1.5.70。速卖通定价器交付 v2 原型网页（POP 全球运费兜底/半托管JIT/全托管），待确认后做进软件。",
   "packages": [
     {
-      "version": "1.5.70",
-      "file": "patch-1.5.70.zip",
-      "sha256": "93d7a8cd7c7231280945e816af1419a6ad1755e5ed6b21aa3060a99b02fec660",
-      "bytes": 15880070,
+      "version": "1.5.71",
+      "file": "patch-1.5.71.zip",
+      "sha256": "550d48194eb5aa3b57c7e5ea2ca1a74683aa59ee10bb51db59c66766480442e2",
+      "bytes": 15879494,
       "kind": "asar-zip",
-      "zipSha256": "6f008aeaaf02925d262e7ac118f94c148971199dc5aea4dba2b7adcc107f157d"
+      "zipSha256": "089ea28e804fba16cada0ba3b691d049f826ae5b4e56d9370d5b64170d9946b1"
     }
   ]
 }
