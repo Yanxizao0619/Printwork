@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.74",
+  "latest": "1.5.75",
   "channel": "stable",
-  "publishedAt": "2026-12-15T18:35:00.900Z",
-  "notes": "1.5.74：参考区修复——点勾选圈/卡片可选中（不再被 pointer capture 吞点击），留作模特参考改为选中的每张图各建 1 个模特档案；定价器 1688 批发阶梯起批量与让价% 可编辑（增删档/恢复默认/自动记住）；出入库单据图片下方出入库数字放大为 18px 加粗彩色徽标。",
+  "publishedAt": "2026-12-16T01:05:51.689Z",
+  "notes": "1.5.75：速卖通定价器区域定价国家从 125 延伸到 239 个（重点国家不变，仍是默认前 52 国）；新增「复制全部 239 国 / 下载 CSV（全部 239）」，按上款模板输出 颜色/尺寸 + 239 国 = 241 列 × 5 行；原「按勾选重点国复制/导出」保留。",
   "packages": [
     {
-      "version": "1.5.74",
-      "file": "patch-1.5.74.zip",
-      "sha256": "9cecb4fcbd4f8018d1001259ba5a953ac77331c8c67650e9a35c67ba674dfd12",
-      "bytes": 15926721,
+      "version": "1.5.75",
+      "file": "patch-1.5.75.zip",
+      "sha256": "d67b2e3e2fe8d908488c5b03cb72513b8d9c1c379788ddd89470354efa37793c",
+      "bytes": 15927515,
       "kind": "asar-zip",
-      "zipSha256": "7941f8ce2c384043571f16a4b8de950caef11dc64c69cb52bafe886fa5d247fc"
+      "zipSha256": "b9dd87ef902b046a13f495026681b3717c6fb2899c5f7ce3306a7edcc2a08382"
     }
   ]
 }
