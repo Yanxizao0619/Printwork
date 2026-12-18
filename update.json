@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.78",
+  "latest": "1.5.79",
   "channel": "stable",
-  "publishedAt": "2026-12-18T09:54:40.268Z",
-  "notes": "1.5.78：修复套图生成流程——选好角度后弹独立「套图生成工作台」大窗口（不再直接进套图板块）；每个角度单独生成/重做/丢弃，逐张点「加入套图」才入板块，可移出；没加入的图自动留在成片库。数据库加 draft 列做草稿态，老数据自动兼容，其他功能不受影响。",
+  "publishedAt": "2026-12-18T10:35:17.251Z",
+  "notes": "1.5.79：套图板块点卡片弹详情窗展示整组套图；成片库点卡片放大图即刻置顶显示（不再被成片库遮住）；套图每角度新增独立「头部动作」字段（内置 8 角度差异化默认）并在提示词末尾加强硬覆盖约束，参考模特/参考成片只锁脸不抄头姿。",
   "packages": [
     {
-      "version": "1.5.78",
-      "file": "patch-1.5.78.zip",
-      "sha256": "d7da718e9f56319bee37affdf216c370b211f9decab0c7f1ee5f4ba8b8eb6378",
-      "bytes": 15815585,
+      "version": "1.5.79",
+      "file": "patch-1.5.79.zip",
+      "sha256": "3e2b52aa20da1eb390e2a560c57085dceceea15ae5caacefa16e6904279e1ca1",
+      "bytes": 15816948,
       "kind": "asar-zip",
-      "zipSha256": "25eac06eb7beb8118fee61e4f2a72a8c77c18421cc2f5f779416c657b903adf1"
+      "zipSha256": "b7f2558637996c1b267dced7fae129ba9a18fcceb62620f00dd2bdf4982c129c"
     }
   ]
 }
