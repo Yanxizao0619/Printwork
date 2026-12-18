@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.77",
+  "latest": "1.5.78",
   "channel": "stable",
-  "publishedAt": "2026-12-18T08:19:29.033Z",
-  "notes": "1.5.77：恢复左侧栏「回收站」入口（操作日志上方，带数量角标，点进/点出）；印花/衣服/成衣三库回收站统一可进、切库保持回收站态（按库分别看）；回收站内右键删除改为「彻底删除（不可恢复）」直接物理删文件，保留恢复/清空。",
+  "publishedAt": "2026-12-18T09:54:40.268Z",
+  "notes": "1.5.78：修复套图生成流程——选好角度后弹独立「套图生成工作台」大窗口（不再直接进套图板块）；每个角度单独生成/重做/丢弃，逐张点「加入套图」才入板块，可移出；没加入的图自动留在成片库。数据库加 draft 列做草稿态，老数据自动兼容，其他功能不受影响。",
   "packages": [
     {
-      "version": "1.5.77",
-      "file": "patch-1.5.77.zip",
-      "sha256": "48ab4ca2973543fad12b22af78bcee9c7aeaa0b8776b1d231a12fc0c53d50e40",
-      "bytes": 15811462,
+      "version": "1.5.78",
+      "file": "patch-1.5.78.zip",
+      "sha256": "d7da718e9f56319bee37affdf216c370b211f9decab0c7f1ee5f4ba8b8eb6378",
+      "bytes": 15815585,
       "kind": "asar-zip",
-      "zipSha256": "bd7e485ebbdfe89d50d7d5d11f9095118771d03ec5e4c3ea09d6ba4d98ab3f4a"
+      "zipSha256": "25eac06eb7beb8118fee61e4f2a72a8c77c18421cc2f5f779416c657b903adf1"
     }
   ]
 }
