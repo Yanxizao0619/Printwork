@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.79",
+  "latest": "1.5.80",
   "channel": "stable",
-  "publishedAt": "2026-12-18T10:35:17.251Z",
-  "notes": "1.5.79：套图板块点卡片弹详情窗展示整组套图；成片库点卡片放大图即刻置顶显示（不再被成片库遮住）；套图每角度新增独立「头部动作」字段（内置 8 角度差异化默认）并在提示词末尾加强硬覆盖约束，参考模特/参考成片只锁脸不抄头姿。",
+  "publishedAt": "2026-12-19T04:08:58.393Z",
+  "notes": "1.5.80：①参考区转模特库改为复制到模特库私有目录（删参考区不再空白）+旧坏档案缺图角标；②成衣预览新增「大图选衣服」放大窗口（同大图选印花）；③排版工作台新增历史记录（撤销/重做/点步骤跳回，Ctrl+Z/Ctrl+Shift+Z，本次会话 50 步）。",
   "packages": [
     {
-      "version": "1.5.79",
-      "file": "patch-1.5.79.zip",
-      "sha256": "3e2b52aa20da1eb390e2a560c57085dceceea15ae5caacefa16e6904279e1ca1",
-      "bytes": 15816948,
+      "version": "1.5.80",
+      "file": "patch-1.5.80.zip",
+      "sha256": "c1cd6e91f424536fb068a26b6552666dc5a379e1c65af6f6c6653fde3ec1a74f",
+      "bytes": 15820429,
       "kind": "asar-zip",
-      "zipSha256": "b7f2558637996c1b267dced7fae129ba9a18fcceb62620f00dd2bdf4982c129c"
+      "zipSha256": "5303fb9a1bdc96bbec6f7c5e38e44ab3e34ea28dfad9a424957aa1c5370fc59e"
     }
   ]
 }
