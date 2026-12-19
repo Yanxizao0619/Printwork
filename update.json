@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.82",
+  "latest": "1.5.83",
   "channel": "stable",
-  "publishedAt": "2026-12-19T05:53:07.719Z",
-  "notes": "1.5.82：全面性能优化——43 个组件改按需订阅（勾选只重绘单卡/隐藏视图加 memo 不再跟着重渲染）；启动与切库并行加载 + 过期响应保护；缩略图长效缓存 + 并发自愈去重 + 列表懒加载与离屏跳过渲染。实测勾选高频更新耗时 -47%、切回印花库 77→15~48ms、切回排版 17→5.5ms。",
+  "publishedAt": "2026-12-19T06:18:30.065Z",
+  "notes": "1.5.83：AI 模特试穿选项预览图——全量离线预览（色卡/矢量图标，1100+ 项零等待）；缺失项与自定义项可点 ✨ 免费 AI 实时生成并永久缓存到库目录 ai/option-thumbs；支持 Pollinations（默认免费）与 Cloudflare Workers AI（约230张/天）两种来源，限流有明确提示；设置页新增「选项预览图」配置。",
   "packages": [
     {
-      "version": "1.5.82",
-      "file": "patch-1.5.82.zip",
-      "sha256": "31188c1ae50acb1b44d09375fcb01349db0354790ad11b9a68381fd81074678f",
-      "bytes": 15826711,
+      "version": "1.5.83",
+      "file": "patch-1.5.83.zip",
+      "sha256": "950eacb2fd89a9335ba452c0f6c4d9203c81340842f94db818f390f122df7ee6",
+      "bytes": 15845436,
       "kind": "asar-zip",
-      "zipSha256": "be72d99c0f0637d5faff97b58888bc4addb2b08a29373b594ff9bf275fd9eff5"
+      "zipSha256": "27c3352786136a1e37b80163a031242fe1668d7966f305058a7f89b43950998b"
     }
   ]
 }
