@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.80",
+  "latest": "1.5.81",
   "channel": "stable",
-  "publishedAt": "2026-12-19T04:08:58.393Z",
-  "notes": "1.5.80：①参考区转模特库改为复制到模特库私有目录（删参考区不再空白）+旧坏档案缺图角标；②成衣预览新增「大图选衣服」放大窗口（同大图选印花）；③排版工作台新增历史记录（撤销/重做/点步骤跳回，Ctrl+Z/Ctrl+Shift+Z，本次会话 50 步）。",
+  "publishedAt": "2026-12-19T04:36:48.784Z",
+  "notes": "1.5.81：①全软件快捷键（Ctrl+K/+/ Ctrl+Z / Ctrl+A / Ctrl+1~9 切板块 / Ctrl+F 搜索 / Delete 回收站 / 排版撤销重做 / 成衣预览 Ctrl+S 导出 / 模特 Ctrl+Enter 生成），支持设置里改键、冲突提示、恢复默认、Ctrl+/ 速查；②文案第一批精简 10 处。",
   "packages": [
     {
-      "version": "1.5.80",
-      "file": "patch-1.5.80.zip",
-      "sha256": "c1cd6e91f424536fb068a26b6552666dc5a379e1c65af6f6c6653fde3ec1a74f",
-      "bytes": 15820429,
+      "version": "1.5.81",
+      "file": "patch-1.5.81.zip",
+      "sha256": "d6d915483122bfd550fb1a040393abe0e229b4d200b134600a28e0d8e7d7fd4e",
+      "bytes": 15824886,
       "kind": "asar-zip",
-      "zipSha256": "5303fb9a1bdc96bbec6f7c5e38e44ab3e34ea28dfad9a424957aa1c5370fc59e"
+      "zipSha256": "ac115818508acefeefd7a46562dd8423a49c4bd5be7781e8723a57c64f6f4bb6"
     }
   ]
 }
