@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "print-workbench",
-  "latest": "1.5.81",
+  "latest": "1.5.82",
   "channel": "stable",
-  "publishedAt": "2026-12-19T04:36:48.784Z",
-  "notes": "1.5.81：①全软件快捷键（Ctrl+K/+/ Ctrl+Z / Ctrl+A / Ctrl+1~9 切板块 / Ctrl+F 搜索 / Delete 回收站 / 排版撤销重做 / 成衣预览 Ctrl+S 导出 / 模特 Ctrl+Enter 生成），支持设置里改键、冲突提示、恢复默认、Ctrl+/ 速查；②文案第一批精简 10 处。",
+  "publishedAt": "2026-12-19T05:53:07.719Z",
+  "notes": "1.5.82：全面性能优化——43 个组件改按需订阅（勾选只重绘单卡/隐藏视图加 memo 不再跟着重渲染）；启动与切库并行加载 + 过期响应保护；缩略图长效缓存 + 并发自愈去重 + 列表懒加载与离屏跳过渲染。实测勾选高频更新耗时 -47%、切回印花库 77→15~48ms、切回排版 17→5.5ms。",
   "packages": [
     {
-      "version": "1.5.81",
-      "file": "patch-1.5.81.zip",
-      "sha256": "d6d915483122bfd550fb1a040393abe0e229b4d200b134600a28e0d8e7d7fd4e",
-      "bytes": 15824886,
+      "version": "1.5.82",
+      "file": "patch-1.5.82.zip",
+      "sha256": "31188c1ae50acb1b44d09375fcb01349db0354790ad11b9a68381fd81074678f",
+      "bytes": 15826711,
       "kind": "asar-zip",
-      "zipSha256": "ac115818508acefeefd7a46562dd8423a49c4bd5be7781e8723a57c64f6f4bb6"
+      "zipSha256": "be72d99c0f0637d5faff97b58888bc4addb2b08a29373b594ff9bf275fd9eff5"
     }
   ]
 }
